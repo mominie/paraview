@@ -1,0 +1,24 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python.dir/CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python/vtkPVGenerateGlobalIdsPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python.dir/CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python/vtkPVGenerateGlobalIdsPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python.dir/CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python/vtkPVGhostCellsGeneratorPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python.dir/CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python/vtkPVGhostCellsGeneratorPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python.dir/CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python/vtkPVProbeLineFilterPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python.dir/CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python/vtkPVProbeLineFilterPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python.dir/CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2PythonPython/vtkPVVTKExtensionsFiltersParallelDIY2PythonInit.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python.dir/CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2PythonPython/vtkPVVTKExtensionsFiltersParallelDIY2PythonInit.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python.dir/CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2PythonPython/vtkPVVTKExtensionsFiltersParallelDIY2PythonInitImpl.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python.dir/CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2PythonPython/vtkPVVTKExtensionsFiltersParallelDIY2PythonInitImpl.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python/vtkPVGenerateGlobalIdsPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python/vtkPVGhostCellsGeneratorPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python/vtkPVProbeLineFilterPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2PythonPython/vtkPVVTKExtensionsFiltersParallelDIY2PythonInit.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2PythonPython/vtkPVVTKExtensionsFiltersParallelDIY2PythonInitImpl.cxx"
+  "lib/python3.12/site-packages/paraview/modules/vtkPVVTKExtensionsFiltersParallelDIY2.pdb"
+  "lib/python3.12/site-packages/paraview/modules/vtkPVVTKExtensionsFiltersParallelDIY2.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkPVVTKExtensionsFiltersParallelDIY2Python.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

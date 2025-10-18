@@ -1,0 +1,7 @@
+vtkPVVTKExtensionsFiltersParallel
+vtkPVGenerateProcessIds
+vtkPVRemoveGhosts
+DEPENDS
+vtkmodules.vtkCommonCore
+vtkmodules.vtkCommonExecutionModel
+paraview.modules.vtkPVVTKExtensionsFiltersGeneral

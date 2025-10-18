@@ -1,0 +1,4 @@
+vtkIOPIO
+vtkPIOReader
+DEPENDS
+vtkmodules.vtkCommonExecutionModel

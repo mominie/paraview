@@ -1,0 +1,5 @@
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/ContextOpenGL2/vtkOpenGLContextActor.h;vtkRenderingContextOpenGL2
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/ContextOpenGL2/vtkOpenGLContextBufferId.h;vtkRenderingContextOpenGL2
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/ContextOpenGL2/vtkOpenGLContextDevice2D.h;vtkRenderingContextOpenGL2
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/ContextOpenGL2/vtkOpenGLContextDevice3D.h;vtkRenderingContextOpenGL2
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/ContextOpenGL2/vtkOpenGLPropItem.h;vtkRenderingContextOpenGL2

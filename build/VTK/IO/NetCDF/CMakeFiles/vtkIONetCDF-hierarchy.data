@@ -1,0 +1,9 @@
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/NetCDF/vtkMPASReader.h;vtkIONetCDF
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/NetCDF/vtkNetCDFCAMReader.h;vtkIONetCDF
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/NetCDF/vtkNetCDFCFReader.h;vtkIONetCDF
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/NetCDF/vtkNetCDFCFWriter.h;vtkIONetCDF
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/NetCDF/vtkNetCDFPOPReader.h;vtkIONetCDF
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/NetCDF/vtkNetCDFReader.h;vtkIONetCDF
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/NetCDF/vtkNetCDFUGRIDReader.h;vtkIONetCDF
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/NetCDF/vtkSLACParticleReader.h;vtkIONetCDF
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/NetCDF/vtkSLACReader.h;vtkIONetCDF

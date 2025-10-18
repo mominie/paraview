@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOFDSCS.a CMakeFiles/vtkIOFDSCS.dir/CMakeFiles/vtkIOFDSCS/vtkFDSReaderClientServer.cxx.o CMakeFiles/vtkIOFDSCS.dir/CMakeFiles/vtkIOFDSCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOFDSCS.a

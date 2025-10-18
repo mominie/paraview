@@ -1,0 +1,24 @@
+{
+	"BUILD_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Clients/ParaView/paraview_autogen",
+	"CMAKE_BINARY_DIR" : "/home/ahmetd/BachelorThesis/paraview/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Clients/ParaView",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/ahmetd/BachelorThesis/paraview/Clients/ParaView",
+	"CMAKE_SOURCE_DIR" : "/home/ahmetd/BachelorThesis/paraview",
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Clients/ParaView/paraview_autogen/include",
+	"INPUTS" : 
+	[
+		"/home/ahmetd/BachelorThesis/paraview/Clients/ParaView/ParaViewFilters.xml",
+		"/home/ahmetd/BachelorThesis/paraview/Clients/ParaView/ParaViewSources.xml"
+	],
+	"LOCK_FILE" : "/home/ahmetd/BachelorThesis/paraview/build/Clients/ParaView/CMakeFiles/paraview_autogen.dir/AutoRcc_paraview_configuration_EJRQKI7XPS_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "paraview_configuration" ],
+	"OUTPUT_CHECKSUM" : "EJRQKI7XPS",
+	"OUTPUT_NAME" : "qrc_paraview_configuration.cpp",
+	"RCC_EXECUTABLE" : "/usr/lib/qt6/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/ahmetd/BachelorThesis/paraview/build/Clients/ParaView/CMakeFiles/paraview_autogen.dir/AutoRcc_paraview_configuration_EJRQKI7XPS_Used.txt",
+	"SOURCE" : "/home/ahmetd/BachelorThesis/paraview/build/Clients/ParaView/paraview_configuration.qrc",
+	"VERBOSITY" : 0
+}

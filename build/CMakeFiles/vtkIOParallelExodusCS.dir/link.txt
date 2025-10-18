@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOParallelExodusCS.a CMakeFiles/vtkIOParallelExodusCS.dir/CMakeFiles/vtkIOParallelExodusCS/vtkPExodusIIReaderClientServer.cxx.o CMakeFiles/vtkIOParallelExodusCS.dir/CMakeFiles/vtkIOParallelExodusCS/vtkPExodusIIWriterClientServer.cxx.o CMakeFiles/vtkIOParallelExodusCS.dir/CMakeFiles/vtkIOParallelExodusCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOParallelExodusCS.a

@@ -1,0 +1,8 @@
+vtkPVInSitu
+vtkInSituInitializationHelper
+vtkInSituPythonConduitHelper
+vtkInSituPipeline
+vtkInSituPipelineIO
+vtkInSituPipelinePython
+DEPENDS
+vtkmodules.vtkCommonCore

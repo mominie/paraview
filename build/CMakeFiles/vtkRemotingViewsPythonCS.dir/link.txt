@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkRemotingViewsPythonCS.a CMakeFiles/vtkRemotingViewsPythonCS.dir/CMakeFiles/vtkRemotingViewsPythonCS/vtkPythonRepresentationClientServer.cxx.o CMakeFiles/vtkRemotingViewsPythonCS.dir/CMakeFiles/vtkRemotingViewsPythonCS/vtkPythonViewClientServer.cxx.o CMakeFiles/vtkRemotingViewsPythonCS.dir/CMakeFiles/vtkRemotingViewsPythonCS/vtkSMPythonViewProxyClientServer.cxx.o CMakeFiles/vtkRemotingViewsPythonCS.dir/CMakeFiles/vtkRemotingViewsPythonCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkRemotingViewsPythonCS.a

@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkRemotingSettingsCS.a CMakeFiles/vtkRemotingSettingsCS.dir/CMakeFiles/vtkRemotingSettingsCS/vtkPVGeneralSettingsClientServer.cxx.o CMakeFiles/vtkRemotingSettingsCS.dir/CMakeFiles/vtkRemotingSettingsCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkRemotingSettingsCS.a

@@ -1,0 +1,34 @@
+{
+	"BUILD_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/SLACTools/SLACTools_autogen",
+	"CMAKE_BINARY_DIR" : "/home/ahmetd/BachelorThesis/paraview/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/SLACTools",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/ahmetd/BachelorThesis/paraview/Plugins/SLACTools",
+	"CMAKE_SOURCE_DIR" : "/home/ahmetd/BachelorThesis/paraview",
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/SLACTools/SLACTools_autogen/include",
+	"INPUTS" : 
+	[
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/SLACTools/Icons/BackgroundBW.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/SLACTools/Icons/XPlusSideways.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/SLACTools/Icons/ResetRangeTemporal.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/SLACTools/Icons/ShowWireframeAndBack.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/SLACTools/Icons/ShowParticles.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/SLACTools/Icons/PlotOverZ.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/SLACTools/Icons/EField.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/SLACTools/Icons/ShowSolid.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/SLACTools/Icons/ShowWireframeSolid.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/SLACTools/Icons/BField.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/SLACTools/Icons/DataLoadManager.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/SLACTools/Icons/ResetRangeCurrentTime.png"
+	],
+	"LOCK_FILE" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/SLACTools/CMakeFiles/SLACTools_autogen.dir/AutoRcc_SLACTools_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "SLACTools" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_SLACTools.cpp",
+	"RCC_EXECUTABLE" : "/usr/lib/qt6/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/SLACTools/CMakeFiles/SLACTools_autogen.dir/AutoRcc_SLACTools_EWIEGA46WW_Used.txt",
+	"SOURCE" : "/home/ahmetd/BachelorThesis/paraview/Plugins/SLACTools/SLACTools.qrc",
+	"VERBOSITY" : 0
+}

@@ -1,0 +1,12 @@
+vtkPVPythonCatalyst
+FortranPythonAdaptorAPIMangling
+CPythonAdaptorAPI
+vtkCPPythonAdaptorAPI
+vtkCPPythonPipeline
+vtkCPPythonScriptPipeline
+vtkCPPythonScriptV2Helper
+vtkCPPythonScriptV2Pipeline
+vtkCPPythonStringPipeline
+FortranPythonAdaptorAPI
+DEPENDS
+paraview.modules.vtkPVCatalyst

@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libvtkArrowGlyphFilterCS.a CMakeFiles/vtkArrowGlyphFilterCS.dir/CMakeFiles/vtkArrowGlyphFilterCS/vtkArrowGlyphFilterClientServer.cxx.o CMakeFiles/vtkArrowGlyphFilterCS.dir/CMakeFiles/vtkArrowGlyphFilterCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libvtkArrowGlyphFilterCS.a

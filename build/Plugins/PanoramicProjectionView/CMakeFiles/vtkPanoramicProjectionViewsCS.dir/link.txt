@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libvtkPanoramicProjectionViewsCS.a CMakeFiles/vtkPanoramicProjectionViewsCS.dir/CMakeFiles/vtkPanoramicProjectionViewsCS/vtkPVPanoramicProjectionViewClientServer.cxx.o CMakeFiles/vtkPanoramicProjectionViewsCS.dir/CMakeFiles/vtkPanoramicProjectionViewsCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libvtkPanoramicProjectionViewsCS.a

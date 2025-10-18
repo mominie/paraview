@@ -1,0 +1,10 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed/uses_undefined.c
+

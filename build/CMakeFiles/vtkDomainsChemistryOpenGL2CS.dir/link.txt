@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkDomainsChemistryOpenGL2CS.a CMakeFiles/vtkDomainsChemistryOpenGL2CS.dir/CMakeFiles/vtkDomainsChemistryOpenGL2CS/vtkOpenGLMoleculeMapperClientServer.cxx.o CMakeFiles/vtkDomainsChemistryOpenGL2CS.dir/CMakeFiles/vtkDomainsChemistryOpenGL2CSInit.cxx.o
+/usr/bin/ranlib lib/libvtkDomainsChemistryOpenGL2CS.a

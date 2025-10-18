@@ -1,0 +1,6 @@
+vtkRenderingVolumeAMR
+vtkAMRVolumeMapper
+DEPENDS
+vtkmodules.vtkImagingCore
+vtkmodules.vtkRenderingVolume
+vtkmodules.vtkRenderingVolumeOpenGL2

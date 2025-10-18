@@ -1,0 +1,42 @@
+file(REMOVE_RECURSE
+  "../../lib/.1"
+  "../../lib/libvtkPVVTKExtensionsInteractionStyle-pv5.13.pdb"
+  "../../lib/libvtkPVVTKExtensionsInteractionStyle-pv5.13.so"
+  "../../lib/libvtkPVVTKExtensionsInteractionStyle-pv5.13.so.1"
+  "../../lib/libvtkPVVTKExtensionsInteractionStyle-pv5.13.so.5.13"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkCameraManipulator.cxx.o"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkCameraManipulator.cxx.o.d"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkCameraManipulatorGUIHelper.cxx.o"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkCameraManipulatorGUIHelper.cxx.o.d"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVInteractorStyle.cxx.o"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVInteractorStyle.cxx.o.d"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVJoystickFly.cxx.o"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVJoystickFly.cxx.o.d"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVJoystickFlyIn.cxx.o"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVJoystickFlyIn.cxx.o.d"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVJoystickFlyOut.cxx.o"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVJoystickFlyOut.cxx.o.d"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVTrackballEnvironmentRotate.cxx.o"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVTrackballEnvironmentRotate.cxx.o.d"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVTrackballMoveActor.cxx.o"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVTrackballMoveActor.cxx.o.d"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVTrackballMultiRotate.cxx.o"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVTrackballMultiRotate.cxx.o.d"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVTrackballPan.cxx.o"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVTrackballPan.cxx.o.d"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVTrackballRoll.cxx.o"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVTrackballRoll.cxx.o.d"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVTrackballRotate.cxx.o"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVTrackballRotate.cxx.o.d"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVTrackballZoom.cxx.o"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVTrackballZoom.cxx.o.d"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVTrackballZoomToMouse.cxx.o"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkPVTrackballZoomToMouse.cxx.o.d"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkTrackballPan.cxx.o"
+  "CMakeFiles/VTKExtensionsInteractionStyle.dir/vtkTrackballPan.cxx.o.d"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/VTKExtensionsInteractionStyle.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

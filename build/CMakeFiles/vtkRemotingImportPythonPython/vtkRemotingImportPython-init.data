@@ -1,0 +1,6 @@
+vtkRemotingImport
+vtkSIImporterProxy
+vtkSMImporterProxy
+vtkSMImporterFactory
+DEPENDS
+paraview.modules.vtkRemotingServerManager

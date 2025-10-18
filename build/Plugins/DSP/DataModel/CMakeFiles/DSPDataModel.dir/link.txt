@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../../lib/paraview-5.13/plugins/DigitalSignalProcessing/libvtkDSPDataModel.a CMakeFiles/DSPDataModel.dir/vtkDSPIterator.cxx.o CMakeFiles/DSPDataModel.dir/vtkDSPMultiBlockIterator.cxx.o CMakeFiles/DSPDataModel.dir/vtkDSPTableIterator.cxx.o
+/usr/bin/ranlib ../../../lib/paraview-5.13/plugins/DigitalSignalProcessing/libvtkDSPDataModel.a

@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOCGNSReaderCS.a CMakeFiles/vtkIOCGNSReaderCS.dir/CMakeFiles/vtkIOCGNSReaderCS/vtkCGNSFileSeriesReaderClientServer.cxx.o CMakeFiles/vtkIOCGNSReaderCS.dir/CMakeFiles/vtkIOCGNSReaderCS/vtkCGNSReaderClientServer.cxx.o CMakeFiles/vtkIOCGNSReaderCS.dir/CMakeFiles/vtkIOCGNSReaderCS/vtkCONVERGECFDCGNSReaderClientServer.cxx.o CMakeFiles/vtkIOCGNSReaderCS.dir/CMakeFiles/vtkIOCGNSReaderCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOCGNSReaderCS.a

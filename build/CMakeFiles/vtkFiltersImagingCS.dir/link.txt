@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkFiltersImagingCS.a CMakeFiles/vtkFiltersImagingCS.dir/CMakeFiles/vtkFiltersImagingCS/vtkComputeHistogram2DOutliersClientServer.cxx.o CMakeFiles/vtkFiltersImagingCS.dir/CMakeFiles/vtkFiltersImagingCS/vtkExtractHistogram2DClientServer.cxx.o CMakeFiles/vtkFiltersImagingCS.dir/CMakeFiles/vtkFiltersImagingCS/vtkPairwiseExtractHistogram2DClientServer.cxx.o CMakeFiles/vtkFiltersImagingCS.dir/CMakeFiles/vtkFiltersImagingCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkFiltersImagingCS.a

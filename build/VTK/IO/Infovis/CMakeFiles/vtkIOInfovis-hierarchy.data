@@ -1,0 +1,17 @@
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Infovis/vtkBiomTableReader.h;vtkIOInfovis
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Infovis/vtkChacoGraphReader.h;vtkIOInfovis
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Infovis/vtkDelimitedTextReader.h;vtkIOInfovis
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Infovis/vtkDIMACSGraphReader.h;vtkIOInfovis
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Infovis/vtkDIMACSGraphWriter.h;vtkIOInfovis
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Infovis/vtkFixedWidthTextReader.h;vtkIOInfovis
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Infovis/vtkISIReader.h;vtkIOInfovis
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Infovis/vtkMultiNewickTreeReader.h;vtkIOInfovis
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Infovis/vtkNewickTreeReader.h;vtkIOInfovis
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Infovis/vtkNewickTreeWriter.h;vtkIOInfovis
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Infovis/vtkPhyloXMLTreeReader.h;vtkIOInfovis
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Infovis/vtkPhyloXMLTreeWriter.h;vtkIOInfovis
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Infovis/vtkRISReader.h;vtkIOInfovis
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Infovis/vtkTemporalDelimitedTextReader.h;vtkIOInfovis
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Infovis/vtkTulipReader.h;vtkIOInfovis
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Infovis/vtkXGMLReader.h;vtkIOInfovis
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Infovis/vtkXMLTreeReader.h;vtkIOInfovis

@@ -1,0 +1,1 @@
+/usr/bin/cc -fPIC -O3 -DNDEBUG -Wl,-lc -shared -Wl,-soname,libvtksqlite-pv5.13.so.1 -o ../../../../lib/libvtksqlite-pv5.13.so.5.13 CMakeFiles/sqlite.dir/sqlite3.c.o  -Wl,-rpath,::::::: -ldl 

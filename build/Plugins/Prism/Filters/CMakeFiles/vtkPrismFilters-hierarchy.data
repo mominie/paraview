@@ -1,0 +1,3 @@
+/home/ahmetd/BachelorThesis/paraview/Plugins/Prism/Filters/vtkPrismGeometryConverter.h;vtkPrismFilters
+/home/ahmetd/BachelorThesis/paraview/Plugins/Prism/Filters/vtkSimulationPointCloudFilter.h;vtkPrismFilters
+/home/ahmetd/BachelorThesis/paraview/Plugins/Prism/Filters/vtkSimulationToPrismFilter.h;vtkPrismFilters

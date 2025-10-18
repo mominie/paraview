@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG -Wl,-lc CMakeFiles/WrapSerDes.dir/vtkWrapSerDes.c.o CMakeFiles/WrapSerDes.dir/vtkWrapSerDesClass.c.o CMakeFiles/WrapSerDes.dir/vtkWrapSerDesProperty.c.o -o ../../../bin/vtkWrapSerDes-pv5.13  -Wl,-rpath,"\$ORIGIN/../lib::::::::" ../../../lib/libvtkWrappingTools-pv5.13.so.5.13 

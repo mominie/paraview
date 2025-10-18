@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libvtkDigitalRocksFiltersCS.a CMakeFiles/vtkDigitalRocksFiltersCS.dir/CMakeFiles/vtkDigitalRocksFiltersCS/vtkPMaterialClusterAnalysisFilterClientServer.cxx.o CMakeFiles/vtkDigitalRocksFiltersCS.dir/CMakeFiles/vtkDigitalRocksFiltersCS/vtkPMaterialClusterExplodeFilterClientServer.cxx.o CMakeFiles/vtkDigitalRocksFiltersCS.dir/CMakeFiles/vtkDigitalRocksFiltersCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libvtkDigitalRocksFiltersCS.a

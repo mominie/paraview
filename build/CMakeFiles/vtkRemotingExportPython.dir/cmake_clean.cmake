@@ -1,0 +1,42 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPython/vtkPVGL2PSExporterPython.cxx.o"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPython/vtkPVGL2PSExporterPython.cxx.o.d"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPython/vtkPVWebExporterPython.cxx.o"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPython/vtkPVWebExporterPython.cxx.o.d"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPython/vtkPVX3DExporterPython.cxx.o"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPython/vtkPVX3DExporterPython.cxx.o.d"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPython/vtkSMCSVExporterProxyPython.cxx.o"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPython/vtkSMCSVExporterProxyPython.cxx.o.d"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPython/vtkSMCSVProxiesInitializationHelperPython.cxx.o"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPython/vtkSMCSVProxiesInitializationHelperPython.cxx.o.d"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPython/vtkSMExporterProxyPython.cxx.o"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPython/vtkSMExporterProxyPython.cxx.o.d"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPython/vtkSMGL2PSExporterProxyPython.cxx.o"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPython/vtkSMGL2PSExporterProxyPython.cxx.o.d"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPython/vtkSMRenderViewExporterProxyPython.cxx.o"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPython/vtkSMRenderViewExporterProxyPython.cxx.o.d"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPython/vtkSMViewExportHelperPython.cxx.o"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPython/vtkSMViewExportHelperPython.cxx.o.d"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPythonPython/vtkRemotingExportPythonInit.cxx.o"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPythonPython/vtkRemotingExportPythonInit.cxx.o.d"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPythonPython/vtkRemotingExportPythonInitImpl.cxx.o"
+  "CMakeFiles/vtkRemotingExportPython.dir/CMakeFiles/vtkRemotingExportPythonPython/vtkRemotingExportPythonInitImpl.cxx.o.d"
+  "CMakeFiles/vtkRemotingExportPython/vtkPVGL2PSExporterPython.cxx"
+  "CMakeFiles/vtkRemotingExportPython/vtkPVWebExporterPython.cxx"
+  "CMakeFiles/vtkRemotingExportPython/vtkPVX3DExporterPython.cxx"
+  "CMakeFiles/vtkRemotingExportPython/vtkSMCSVExporterProxyPython.cxx"
+  "CMakeFiles/vtkRemotingExportPython/vtkSMCSVProxiesInitializationHelperPython.cxx"
+  "CMakeFiles/vtkRemotingExportPython/vtkSMExporterProxyPython.cxx"
+  "CMakeFiles/vtkRemotingExportPython/vtkSMGL2PSExporterProxyPython.cxx"
+  "CMakeFiles/vtkRemotingExportPython/vtkSMRenderViewExporterProxyPython.cxx"
+  "CMakeFiles/vtkRemotingExportPython/vtkSMViewExportHelperPython.cxx"
+  "CMakeFiles/vtkRemotingExportPythonPython/vtkRemotingExportPythonInit.cxx"
+  "CMakeFiles/vtkRemotingExportPythonPython/vtkRemotingExportPythonInitImpl.cxx"
+  "lib/python3.12/site-packages/paraview/modules/vtkRemotingExport.pdb"
+  "lib/python3.12/site-packages/paraview/modules/vtkRemotingExport.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkRemotingExportPython.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

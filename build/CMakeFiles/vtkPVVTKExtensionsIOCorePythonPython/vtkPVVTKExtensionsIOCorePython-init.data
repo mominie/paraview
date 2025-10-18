@@ -1,0 +1,16 @@
+vtkPVVTKExtensionsIOCore
+vtkAdditionalFieldReader
+vtkCSVWriter
+vtkFileSeriesReader
+vtkFileSeriesWriter
+vtkMetaReader
+vtkParallelSerialWriter
+vtkPVDReader
+vtkStringReader
+vtkStringWriter
+vtkXMLCollectionReader
+vtkXMLPVDWriter
+DEPENDS
+vtkmodules.vtkCommonExecutionModel
+vtkmodules.vtkIOCore
+vtkmodules.vtkIOXML

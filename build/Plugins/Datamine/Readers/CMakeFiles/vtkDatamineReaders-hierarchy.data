@@ -1,0 +1,7 @@
+/home/ahmetd/BachelorThesis/paraview/Plugins/Datamine/Readers/vtkDataMineBlockReader.h;vtkDatamineReaders
+/home/ahmetd/BachelorThesis/paraview/Plugins/Datamine/Readers/vtkDataMineDrillHoleReader.h;vtkDatamineReaders
+/home/ahmetd/BachelorThesis/paraview/Plugins/Datamine/Readers/vtkDataMineDummyReader.h;vtkDatamineReaders
+/home/ahmetd/BachelorThesis/paraview/Plugins/Datamine/Readers/vtkDataMinePerimeterReader.h;vtkDatamineReaders
+/home/ahmetd/BachelorThesis/paraview/Plugins/Datamine/Readers/vtkDataMinePointReader.h;vtkDatamineReaders
+/home/ahmetd/BachelorThesis/paraview/Plugins/Datamine/Readers/vtkDataMineReader.h;vtkDatamineReaders
+/home/ahmetd/BachelorThesis/paraview/Plugins/Datamine/Readers/vtkDataMineWireFrameReader.h;vtkDatamineReaders

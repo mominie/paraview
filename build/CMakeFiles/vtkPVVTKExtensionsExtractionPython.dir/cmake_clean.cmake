@@ -1,0 +1,39 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkExtractCellsAlongLinePython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkExtractCellsAlongLinePython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkExtractSelectionRangePython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkExtractSelectionRangePython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkPConvertSelectionPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkPConvertSelectionPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkPVExtractCellsByTypePython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkPVExtractCellsByTypePython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkPVExtractSelectionPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkPVExtractSelectionPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkPVSelectionSourcePython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkPVSelectionSourcePython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkPVSingleOutputExtractSelectionPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkPVSingleOutputExtractSelectionPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkSelectArraysExtractBlocksPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkSelectArraysExtractBlocksPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPythonPython/vtkPVVTKExtensionsExtractionPythonInit.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPythonPython/vtkPVVTKExtensionsExtractionPythonInit.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPythonPython/vtkPVVTKExtensionsExtractionPythonInitImpl.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPythonPython/vtkPVVTKExtensionsExtractionPythonInitImpl.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkExtractCellsAlongLinePython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkExtractSelectionRangePython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkPConvertSelectionPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkPVExtractCellsByTypePython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkPVExtractSelectionPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkPVSelectionSourcePython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkPVSingleOutputExtractSelectionPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPython/vtkSelectArraysExtractBlocksPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPythonPython/vtkPVVTKExtensionsExtractionPythonInit.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPythonPython/vtkPVVTKExtensionsExtractionPythonInitImpl.cxx"
+  "lib/python3.12/site-packages/paraview/modules/vtkPVVTKExtensionsExtraction.pdb"
+  "lib/python3.12/site-packages/paraview/modules/vtkPVVTKExtensionsExtraction.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkPVVTKExtensionsExtractionPython.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

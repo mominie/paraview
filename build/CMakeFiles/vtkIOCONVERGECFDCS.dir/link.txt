@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOCONVERGECFDCS.a CMakeFiles/vtkIOCONVERGECFDCS.dir/CMakeFiles/vtkIOCONVERGECFDCS/vtkCONVERGECFDReaderClientServer.cxx.o CMakeFiles/vtkIOCONVERGECFDCS.dir/CMakeFiles/vtkIOCONVERGECFDCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOCONVERGECFDCS.a

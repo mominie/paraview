@@ -1,0 +1,4 @@
+vtkIOTRUCHAS
+vtkTRUCHASReader
+DEPENDS
+vtkmodules.vtkCommonExecutionModel

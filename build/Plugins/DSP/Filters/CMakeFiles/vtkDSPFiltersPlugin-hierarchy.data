@@ -1,0 +1,10 @@
+/home/ahmetd/BachelorThesis/paraview/Plugins/DSP/Filters/vtkAccousticUtilities.h;vtkDSPFiltersPlugin
+/home/ahmetd/BachelorThesis/paraview/Plugins/DSP/Filters/vtkBandFiltering.h;vtkDSPFiltersPlugin
+/home/ahmetd/BachelorThesis/paraview/Plugins/DSP/Filters/vtkDSPTableFFT.h;vtkDSPFiltersPlugin
+/home/ahmetd/BachelorThesis/paraview/Plugins/DSP/Filters/vtkMeanPowerSpectralDensity.h;vtkDSPFiltersPlugin
+/home/ahmetd/BachelorThesis/paraview/Plugins/DSP/Filters/vtkMergeReduceTables.h;vtkDSPFiltersPlugin
+/home/ahmetd/BachelorThesis/paraview/Plugins/DSP/Filters/vtkMultiDimensionBrowser.h;vtkDSPFiltersPlugin
+/home/ahmetd/BachelorThesis/paraview/Plugins/DSP/Filters/vtkProjectSpectrumMagnitude.h;vtkDSPFiltersPlugin
+/home/ahmetd/BachelorThesis/paraview/Plugins/DSP/Filters/vtkSoundQuantitiesCalculator.h;vtkDSPFiltersPlugin
+/home/ahmetd/BachelorThesis/paraview/Plugins/DSP/Filters/vtkSpectrogramFilter.h;vtkDSPFiltersPlugin
+/home/ahmetd/BachelorThesis/paraview/Plugins/DSP/Filters/vtkTemporalMultiplexing.h;vtkDSPFiltersPlugin

@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libvtkPrismFiltersCS.a CMakeFiles/vtkPrismFiltersCS.dir/CMakeFiles/vtkPrismFiltersCS/vtkPrismGeometryConverterClientServer.cxx.o CMakeFiles/vtkPrismFiltersCS.dir/CMakeFiles/vtkPrismFiltersCS/vtkSimulationPointCloudFilterClientServer.cxx.o CMakeFiles/vtkPrismFiltersCS.dir/CMakeFiles/vtkPrismFiltersCS/vtkSimulationToPrismFilterClientServer.cxx.o CMakeFiles/vtkPrismFiltersCS.dir/CMakeFiles/vtkPrismFiltersCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libvtkPrismFiltersCS.a

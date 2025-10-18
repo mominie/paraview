@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libvtkPrismServerManagerCS.a CMakeFiles/vtkPrismServerManagerCS.dir/CMakeFiles/vtkPrismServerManagerCS/vtkSMPrismIsSimulationDataDomainClientServer.cxx.o CMakeFiles/vtkPrismServerManagerCS.dir/CMakeFiles/vtkPrismServerManagerCS/vtkSMPrismTableArraysDomainClientServer.cxx.o CMakeFiles/vtkPrismServerManagerCS.dir/CMakeFiles/vtkPrismServerManagerCS/vtkSMPrismThresholdRangeDomainClientServer.cxx.o CMakeFiles/vtkPrismServerManagerCS.dir/CMakeFiles/vtkPrismServerManagerCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libvtkPrismServerManagerCS.a

@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkAcceleratorsVTKmCoreCS.a CMakeFiles/vtkAcceleratorsVTKmCoreCS.dir/CMakeFiles/vtkAcceleratorsVTKmCoreCS/vtkmConfigCoreClientServer.cxx.o CMakeFiles/vtkAcceleratorsVTKmCoreCS.dir/CMakeFiles/vtkAcceleratorsVTKmCoreCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkAcceleratorsVTKmCoreCS.a

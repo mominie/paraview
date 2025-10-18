@@ -1,0 +1,30 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython/vtkAnnotateAttributeDataFilterPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython/vtkAnnotateAttributeDataFilterPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython/vtkCDBWriterPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython/vtkCDBWriterPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython/vtkPythonAnnotationFilterPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython/vtkPythonAnnotationFilterPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython/vtkPythonCalculatorPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython/vtkPythonCalculatorPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython/vtkPythonProgrammableFilterPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython/vtkPythonProgrammableFilterPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersPythonPythonPython/vtkPVVTKExtensionsFiltersPythonPythonInit.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersPythonPythonPython/vtkPVVTKExtensionsFiltersPythonPythonInit.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersPythonPythonPython/vtkPVVTKExtensionsFiltersPythonPythonInitImpl.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersPythonPythonPython/vtkPVVTKExtensionsFiltersPythonPythonInitImpl.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython/vtkAnnotateAttributeDataFilterPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython/vtkCDBWriterPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython/vtkPythonAnnotationFilterPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython/vtkPythonCalculatorPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython/vtkPythonProgrammableFilterPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPythonPython/vtkPVVTKExtensionsFiltersPythonPythonInit.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersPythonPythonPython/vtkPVVTKExtensionsFiltersPythonPythonInitImpl.cxx"
+  "lib/python3.12/site-packages/paraview/modules/vtkPVVTKExtensionsFiltersPython.pdb"
+  "lib/python3.12/site-packages/paraview/modules/vtkPVVTKExtensionsFiltersPython.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkPVVTKExtensionsFiltersPythonPython.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

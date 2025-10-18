@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libvtkSLACFiltersCS.a CMakeFiles/vtkSLACFiltersCS.dir/CMakeFiles/vtkSLACFiltersCS/vtkPTemporalRangesClientServer.cxx.o CMakeFiles/vtkSLACFiltersCS.dir/CMakeFiles/vtkSLACFiltersCS/vtkSamplePlaneSourceClientServer.cxx.o CMakeFiles/vtkSLACFiltersCS.dir/CMakeFiles/vtkSLACFiltersCS/vtkSLACPlaneGlyphsClientServer.cxx.o CMakeFiles/vtkSLACFiltersCS.dir/CMakeFiles/vtkSLACFiltersCS/vtkTemporalRangesClientServer.cxx.o CMakeFiles/vtkSLACFiltersCS.dir/CMakeFiles/vtkSLACFiltersCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libvtkSLACFiltersCS.a

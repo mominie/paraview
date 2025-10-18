@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkCommonColorCS.a CMakeFiles/vtkCommonColorCS.dir/CMakeFiles/vtkCommonColorCS/vtkColorSeriesClientServer.cxx.o CMakeFiles/vtkCommonColorCS.dir/CMakeFiles/vtkCommonColorCS/vtkNamedColorsClientServer.cxx.o CMakeFiles/vtkCommonColorCS.dir/CMakeFiles/vtkCommonColorCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkCommonColorCS.a

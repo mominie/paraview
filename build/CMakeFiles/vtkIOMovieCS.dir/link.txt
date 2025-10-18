@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOMovieCS.a CMakeFiles/vtkIOMovieCS.dir/CMakeFiles/vtkIOMovieCS/vtkIOMovieConfigureClientServer.cxx.o CMakeFiles/vtkIOMovieCS.dir/CMakeFiles/vtkIOMovieCS/vtkGenericMovieWriterClientServer.cxx.o CMakeFiles/vtkIOMovieCS.dir/CMakeFiles/vtkIOMovieCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOMovieCS.a

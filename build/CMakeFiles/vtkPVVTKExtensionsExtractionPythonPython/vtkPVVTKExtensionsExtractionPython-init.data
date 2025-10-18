@@ -1,0 +1,12 @@
+vtkPVVTKExtensionsExtraction
+vtkExtractSelectionRange
+vtkPConvertSelection
+vtkExtractCellsAlongLine
+vtkPVExtractCellsByType
+vtkPVExtractSelection
+vtkPVSelectionSource
+vtkPVSingleOutputExtractSelection
+vtkSelectArraysExtractBlocks
+DEPENDS
+vtkmodules.vtkFiltersExtraction
+vtkmodules.vtkFiltersSources

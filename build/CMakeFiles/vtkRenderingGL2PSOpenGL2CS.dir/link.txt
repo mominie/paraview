@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkRenderingGL2PSOpenGL2CS.a CMakeFiles/vtkRenderingGL2PSOpenGL2CS.dir/CMakeFiles/vtkRenderingGL2PSOpenGL2CS/vtkOpenGLGL2PSHelperImplClientServer.cxx.o CMakeFiles/vtkRenderingGL2PSOpenGL2CS.dir/CMakeFiles/vtkRenderingGL2PSOpenGL2CSInit.cxx.o
+/usr/bin/ranlib lib/libvtkRenderingGL2PSOpenGL2CS.a

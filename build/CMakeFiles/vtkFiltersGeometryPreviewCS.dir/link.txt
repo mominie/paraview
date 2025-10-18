@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkFiltersGeometryPreviewCS.a CMakeFiles/vtkFiltersGeometryPreviewCS.dir/CMakeFiles/vtkFiltersGeometryPreviewCS/vtkOctreeImageToPointSetFilterClientServer.cxx.o CMakeFiles/vtkFiltersGeometryPreviewCS.dir/CMakeFiles/vtkFiltersGeometryPreviewCS/vtkPointSetToOctreeImageFilterClientServer.cxx.o CMakeFiles/vtkFiltersGeometryPreviewCS.dir/CMakeFiles/vtkFiltersGeometryPreviewCS/vtkPointSetStreamerClientServer.cxx.o CMakeFiles/vtkFiltersGeometryPreviewCS.dir/CMakeFiles/vtkFiltersGeometryPreviewCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkFiltersGeometryPreviewCS.a

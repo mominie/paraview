@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "../../lib/libvtkDSPFiltersPluginCS.a"
+  "../../lib/libvtkDSPFiltersPluginCS.pdb"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkAccousticUtilitiesClientServer.cxx.o"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkAccousticUtilitiesClientServer.cxx.o.d"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkBandFilteringClientServer.cxx.o"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkBandFilteringClientServer.cxx.o.d"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkDSPTableFFTClientServer.cxx.o"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkDSPTableFFTClientServer.cxx.o.d"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkMeanPowerSpectralDensityClientServer.cxx.o"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkMeanPowerSpectralDensityClientServer.cxx.o.d"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkMergeReduceTablesClientServer.cxx.o"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkMergeReduceTablesClientServer.cxx.o.d"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkMultiDimensionBrowserClientServer.cxx.o"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkMultiDimensionBrowserClientServer.cxx.o.d"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkProjectSpectrumMagnitudeClientServer.cxx.o"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkProjectSpectrumMagnitudeClientServer.cxx.o.d"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkSoundQuantitiesCalculatorClientServer.cxx.o"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkSoundQuantitiesCalculatorClientServer.cxx.o.d"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkSpectrogramFilterClientServer.cxx.o"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkSpectrogramFilterClientServer.cxx.o.d"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkTemporalMultiplexingClientServer.cxx.o"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCS/vtkTemporalMultiplexingClientServer.cxx.o.d"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCSInit.cxx.o"
+  "CMakeFiles/vtkDSPFiltersPluginCS.dir/CMakeFiles/vtkDSPFiltersPluginCSInit.cxx.o.d"
+  "CMakeFiles/vtkDSPFiltersPluginCS/vtkAccousticUtilitiesClientServer.cxx"
+  "CMakeFiles/vtkDSPFiltersPluginCS/vtkBandFilteringClientServer.cxx"
+  "CMakeFiles/vtkDSPFiltersPluginCS/vtkDSPTableFFTClientServer.cxx"
+  "CMakeFiles/vtkDSPFiltersPluginCS/vtkMeanPowerSpectralDensityClientServer.cxx"
+  "CMakeFiles/vtkDSPFiltersPluginCS/vtkMergeReduceTablesClientServer.cxx"
+  "CMakeFiles/vtkDSPFiltersPluginCS/vtkMultiDimensionBrowserClientServer.cxx"
+  "CMakeFiles/vtkDSPFiltersPluginCS/vtkProjectSpectrumMagnitudeClientServer.cxx"
+  "CMakeFiles/vtkDSPFiltersPluginCS/vtkSoundQuantitiesCalculatorClientServer.cxx"
+  "CMakeFiles/vtkDSPFiltersPluginCS/vtkSpectrogramFilterClientServer.cxx"
+  "CMakeFiles/vtkDSPFiltersPluginCS/vtkTemporalMultiplexingClientServer.cxx"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkDSPFiltersPluginCS.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

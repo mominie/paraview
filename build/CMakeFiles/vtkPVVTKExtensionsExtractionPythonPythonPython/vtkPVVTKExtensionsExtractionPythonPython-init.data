@@ -1,0 +1,4 @@
+vtkPVVTKExtensionsExtractionPython
+vtkPythonSelector
+DEPENDS
+vtkmodules.vtkFiltersExtraction

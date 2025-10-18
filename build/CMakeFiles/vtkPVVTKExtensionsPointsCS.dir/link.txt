@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkPVVTKExtensionsPointsCS.a CMakeFiles/vtkPVVTKExtensionsPointsCS.dir/CMakeFiles/vtkPVVTKExtensionsPointsCS/vtkBoundedPlaneSourceClientServer.cxx.o CMakeFiles/vtkPVVTKExtensionsPointsCS.dir/CMakeFiles/vtkPVVTKExtensionsPointsCS/vtkBoundedVolumeSourceClientServer.cxx.o CMakeFiles/vtkPVVTKExtensionsPointsCS.dir/CMakeFiles/vtkPVVTKExtensionsPointsCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkPVVTKExtensionsPointsCS.a

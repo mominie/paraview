@@ -1,0 +1,33 @@
+{
+	"BUILD_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/ThirdParty/QtTesting/vtkqttesting/qttesting_autogen",
+	"CMAKE_BINARY_DIR" : "/home/ahmetd/BachelorThesis/paraview/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/ThirdParty/QtTesting/vtkqttesting",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/ahmetd/BachelorThesis/paraview/ThirdParty/QtTesting/vtkqttesting",
+	"CMAKE_SOURCE_DIR" : "/home/ahmetd/BachelorThesis/paraview",
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/ThirdParty/QtTesting/vtkqttesting/qttesting_autogen/include",
+	"INPUTS" : 
+	[
+		"/home/ahmetd/BachelorThesis/paraview/ThirdParty/QtTesting/vtkqttesting/Resources/Icons/frameForward.png",
+		"/home/ahmetd/BachelorThesis/paraview/ThirdParty/QtTesting/vtkqttesting/Resources/Icons/check.png",
+		"/home/ahmetd/BachelorThesis/paraview/ThirdParty/QtTesting/vtkqttesting/Resources/Icons/timePlay.png",
+		"/home/ahmetd/BachelorThesis/paraview/ThirdParty/QtTesting/vtkqttesting/Resources/Icons/plus.png",
+		"/home/ahmetd/BachelorThesis/paraview/ThirdParty/QtTesting/vtkqttesting/Resources/Icons/repeat.png",
+		"/home/ahmetd/BachelorThesis/paraview/ThirdParty/QtTesting/vtkqttesting/Resources/Icons/record.png",
+		"/home/ahmetd/BachelorThesis/paraview/ThirdParty/QtTesting/vtkqttesting/Resources/Icons/pause.png",
+		"/home/ahmetd/BachelorThesis/paraview/ThirdParty/QtTesting/vtkqttesting/Resources/Icons/clear.svg",
+		"/home/ahmetd/BachelorThesis/paraview/ThirdParty/QtTesting/vtkqttesting/Resources/Icons/playback-stop.png",
+		"/home/ahmetd/BachelorThesis/paraview/ThirdParty/QtTesting/vtkqttesting/Resources/Icons/info.png",
+		"/home/ahmetd/BachelorThesis/paraview/ThirdParty/QtTesting/vtkqttesting/Resources/Icons/minus.png"
+	],
+	"LOCK_FILE" : "/home/ahmetd/BachelorThesis/paraview/build/ThirdParty/QtTesting/vtkqttesting/CMakeFiles/qttesting_autogen.dir/AutoRcc_QtTesting_S5YYZ2ZCNV_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "QtTesting" ],
+	"OUTPUT_CHECKSUM" : "S5YYZ2ZCNV",
+	"OUTPUT_NAME" : "qrc_QtTesting.cpp",
+	"RCC_EXECUTABLE" : "/usr/lib/qt6/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/ahmetd/BachelorThesis/paraview/build/ThirdParty/QtTesting/vtkqttesting/CMakeFiles/qttesting_autogen.dir/AutoRcc_QtTesting_S5YYZ2ZCNV_Used.txt",
+	"SOURCE" : "/home/ahmetd/BachelorThesis/paraview/ThirdParty/QtTesting/vtkqttesting/Resources/QtTesting.qrc",
+	"VERBOSITY" : 0
+}

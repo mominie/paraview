@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOVeraOutCS.a CMakeFiles/vtkIOVeraOutCS.dir/CMakeFiles/vtkIOVeraOutCS/vtkVeraOutReaderClientServer.cxx.o CMakeFiles/vtkIOVeraOutCS.dir/CMakeFiles/vtkIOVeraOutCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOVeraOutCS.a

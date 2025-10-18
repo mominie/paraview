@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOERFCS.a CMakeFiles/vtkIOERFCS.dir/CMakeFiles/vtkIOERFCS/vtkHDF5HelperClientServer.cxx.o CMakeFiles/vtkIOERFCS.dir/CMakeFiles/vtkIOERFCS/vtkERFReaderClientServer.cxx.o CMakeFiles/vtkIOERFCS.dir/CMakeFiles/vtkIOERFCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOERFCS.a

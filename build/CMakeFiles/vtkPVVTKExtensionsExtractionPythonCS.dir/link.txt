@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkPVVTKExtensionsExtractionPythonCS.a CMakeFiles/vtkPVVTKExtensionsExtractionPythonCS.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPythonCS/vtkPythonSelectorClientServer.cxx.o CMakeFiles/vtkPVVTKExtensionsExtractionPythonCS.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPythonCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkPVVTKExtensionsExtractionPythonCS.a

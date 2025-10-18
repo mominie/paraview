@@ -1,0 +1,4 @@
+vtkPVVTKExtensionsIOExodus
+vtkExodusFileSeriesReader
+DEPENDS
+paraview.modules.vtkPVVTKExtensionsIOCore

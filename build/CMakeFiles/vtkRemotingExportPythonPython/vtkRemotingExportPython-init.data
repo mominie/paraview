@@ -1,0 +1,13 @@
+vtkRemotingExport
+vtkPVGL2PSExporter
+vtkPVWebExporter
+vtkPVX3DExporter
+vtkSMCSVExporterProxy
+vtkSMCSVProxiesInitializationHelper
+vtkSMExporterProxy
+vtkSMGL2PSExporterProxy
+vtkSMRenderViewExporterProxy
+vtkSMViewExportHelper
+DEPENDS
+paraview.modules.vtkRemotingServerManager
+vtkmodules.vtkIOExportGL2PS

@@ -1,0 +1,14 @@
+vtkPVVTKExtensionsAMR
+vtkAMRConnectivity
+vtkAMRDualClip
+vtkAMRDualContour
+vtkAMRDualGridHelper
+vtkAMRFragmentIntegration
+vtkAMRFragmentsFilter
+vtkPVAMRDualClip
+vtkPVAMRDualContour
+vtkPVAMRFragmentIntegration
+DEPENDS
+vtkmodules.vtkCommonSystem
+vtkmodules.vtkFiltersAMR
+vtkmodules.vtkFiltersParallel

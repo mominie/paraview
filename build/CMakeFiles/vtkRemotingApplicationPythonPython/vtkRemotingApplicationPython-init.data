@@ -1,0 +1,4 @@
+vtkRemotingApplication
+vtkInitializationHelper
+DEPENDS
+paraview.modules.vtkRemotingServerManager

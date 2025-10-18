@@ -1,0 +1,5 @@
+vtkPVVTKExtensionsIOImage
+vtkImageFileSeriesReader
+vtkRawImageFileSeriesReader
+DEPENDS
+paraview.modules.vtkPVVTKExtensionsIOCore

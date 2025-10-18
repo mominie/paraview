@@ -1,0 +1,4 @@
+vtkIOVPIC
+vtkVPICReader
+DEPENDS
+vtkmodules.vtkCommonExecutionModel

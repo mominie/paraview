@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libStereoCursorViewsCS.a CMakeFiles/StereoCursorViewsCS.dir/CMakeFiles/StereoCursorViewsCS/vtkPVStereoCursorViewClientServer.cxx.o CMakeFiles/StereoCursorViewsCS.dir/CMakeFiles/StereoCursorViewsCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libStereoCursorViewsCS.a

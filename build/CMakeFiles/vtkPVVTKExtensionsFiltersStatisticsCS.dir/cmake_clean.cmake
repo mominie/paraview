@@ -1,0 +1,29 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS.dir/CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS/vtkPSciVizContingencyStatsClientServer.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS.dir/CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS/vtkPSciVizContingencyStatsClientServer.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS.dir/CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS/vtkPSciVizDescriptiveStatsClientServer.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS.dir/CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS/vtkPSciVizDescriptiveStatsClientServer.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS.dir/CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS/vtkPSciVizKMeansClientServer.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS.dir/CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS/vtkPSciVizKMeansClientServer.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS.dir/CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS/vtkPSciVizMultiCorrelativeStatsClientServer.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS.dir/CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS/vtkPSciVizMultiCorrelativeStatsClientServer.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS.dir/CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS/vtkPSciVizPCAStatsClientServer.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS.dir/CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS/vtkPSciVizPCAStatsClientServer.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS.dir/CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS/vtkSciVizStatisticsClientServer.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS.dir/CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS/vtkSciVizStatisticsClientServer.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS.dir/CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCSInit.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS.dir/CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCSInit.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS/vtkPSciVizContingencyStatsClientServer.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS/vtkPSciVizDescriptiveStatsClientServer.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS/vtkPSciVizKMeansClientServer.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS/vtkPSciVizMultiCorrelativeStatsClientServer.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS/vtkPSciVizPCAStatsClientServer.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS/vtkSciVizStatisticsClientServer.cxx"
+  "lib/libvtkPVVTKExtensionsFiltersStatisticsCS.a"
+  "lib/libvtkPVVTKExtensionsFiltersStatisticsCS.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkPVVTKExtensionsFiltersStatisticsCS.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

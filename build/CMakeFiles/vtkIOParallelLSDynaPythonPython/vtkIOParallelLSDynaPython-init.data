@@ -1,0 +1,4 @@
+vtkIOParallelLSDyna
+vtkPLSDynaReader
+DEPENDS
+vtkmodules.vtkIOLSDyna

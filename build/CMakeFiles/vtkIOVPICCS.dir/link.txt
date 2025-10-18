@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOVPICCS.a CMakeFiles/vtkIOVPICCS.dir/CMakeFiles/vtkIOVPICCS/vtkVPICReaderClientServer.cxx.o CMakeFiles/vtkIOVPICCS.dir/CMakeFiles/vtkIOVPICCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOVPICCS.a

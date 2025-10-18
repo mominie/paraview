@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkRenderingUICS.a CMakeFiles/vtkRenderingUICS.dir/CMakeFiles/vtkRenderingUICS/vtkGenericRenderWindowInteractorClientServer.cxx.o CMakeFiles/vtkRenderingUICS.dir/CMakeFiles/vtkRenderingUICS/vtkXRenderWindowInteractorClientServer.cxx.o CMakeFiles/vtkRenderingUICS.dir/CMakeFiles/vtkRenderingUICSInit.cxx.o
+/usr/bin/ranlib lib/libvtkRenderingUICS.a

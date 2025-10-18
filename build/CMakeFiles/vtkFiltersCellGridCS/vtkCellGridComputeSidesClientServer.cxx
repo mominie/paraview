@@ -1,0 +1,236 @@
+// ClientServer wrapper for vtkCellGridComputeSides object
+//
+#define VTK_WRAPPING_CXX
+#define VTK_STREAMS_FWD_ONLY
+#include "vtkCellGridComputeSides.h"
+#include "vtkSystemIncludes.h"
+#include "vtkClientServerInterpreter.h"
+#include "vtkClientServerStream.h"
+
+
+vtkObjectBase *vtkCellGridComputeSidesClientServerNewCommand(void* /*ctx*/)
+{
+  return vtkCellGridComputeSides::New();
+}
+
+
+static int vtkCellGridComputeSidesCommand(
+  vtkClientServerInterpreter *arlu, vtkObjectBase *ob,
+  const char *method, const vtkClientServerStream& msg,
+  vtkClientServerStream& resultStream, void* /*ctx*/)
+{
+  vtkCellGridComputeSides *op = vtkCellGridComputeSides::SafeDownCast(ob);
+  if(!op)
+    {
+    vtkOStrStreamWrapper vtkmsg;
+    vtkmsg << "Cannot cast " << ob->GetClassName() << " object to vtkCellGridComputeSides.  "
+           << "This probably means the class specifies the incorrect superclass in vtkTypeMacro.";
+    resultStream.Reset();
+    resultStream << vtkClientServerStream::Error
+                 << vtkmsg.str() << 0 << vtkClientServerStream::End;
+    return 0;
+    }
+  (void)arlu;
+  if (!strcmp("New",method) && msg.GetNumberOfArguments(0) == 2)
+    {
+    vtkCellGridComputeSides  *temp20;
+      {
+      temp20 = vtkCellGridComputeSides::New();
+      resultStream.Reset();
+      resultStream << vtkClientServerStream::Reply << (vtkObjectBase *)temp20 << vtkClientServerStream::End;
+      return 1;
+      }
+    }
+  if (!strcmp("IsTypeOf",method) && msg.GetNumberOfArguments(0) == 3)
+    {
+    char    *temp0;
+    int      temp20;
+    if(msg.GetArgument(0, 2, &temp0))
+      {
+      temp20 = vtkCellGridComputeSides::IsTypeOf(temp0);
+      resultStream.Reset();
+      resultStream << vtkClientServerStream::Reply << temp20 << vtkClientServerStream::End;
+      return 1;
+      }
+    }
+  if (!strcmp("IsA",method) && msg.GetNumberOfArguments(0) == 3)
+    {
+    char    *temp0;
+    int      temp20;
+    if(msg.GetArgument(0, 2, &temp0))
+      {
+      temp20 = (op)->IsA(temp0);
+      resultStream.Reset();
+      resultStream << vtkClientServerStream::Reply << temp20 << vtkClientServerStream::End;
+      return 1;
+      }
+    }
+  if (!strcmp("SafeDownCast",method) && msg.GetNumberOfArguments(0) == 3)
+    {
+    vtkObjectBase  *temp0;
+    vtkCellGridComputeSides  *temp20;
+    if(vtkClientServerStreamGetArgumentObject(msg, 0, 2, &temp0, "vtkObjectBase"))
+      {
+      temp20 = vtkCellGridComputeSides::SafeDownCast(temp0);
+      resultStream.Reset();
+      resultStream << vtkClientServerStream::Reply << (vtkObjectBase *)temp20 << vtkClientServerStream::End;
+      return 1;
+      }
+    }
+  if (!strcmp("NewInstance",method) && msg.GetNumberOfArguments(0) == 2)
+    {
+    vtkCellGridComputeSides  *temp20;
+      {
+      temp20 = (op)->NewInstance();
+      resultStream.Reset();
+      resultStream << vtkClientServerStream::Reply << (vtkObjectBase *)temp20 << vtkClientServerStream::End;
+      return 1;
+      }
+    }
+  if (!strcmp("GetNumberOfGenerationsFromBaseType",method) && msg.GetNumberOfArguments(0) == 3)
+    {
+    char    *temp0;
+    long long   temp20;
+    if(msg.GetArgument(0, 2, &temp0))
+      {
+      temp20 = vtkCellGridComputeSides::GetNumberOfGenerationsFromBaseType(temp0);
+      resultStream.Reset();
+      resultStream << vtkClientServerStream::Reply << temp20 << vtkClientServerStream::End;
+      return 1;
+      }
+    }
+  if (!strcmp("GetNumberOfGenerationsFromBase",method) && msg.GetNumberOfArguments(0) == 3)
+    {
+    char    *temp0;
+    long long   temp20;
+    if(msg.GetArgument(0, 2, &temp0))
+      {
+      temp20 = (op)->GetNumberOfGenerationsFromBase(temp0);
+      resultStream.Reset();
+      resultStream << vtkClientServerStream::Reply << temp20 << vtkClientServerStream::End;
+      return 1;
+      }
+    }
+  if (!strcmp("SetPreserveRenderableInputs",method) && msg.GetNumberOfArguments(0) == 3)
+    {
+    bool   temp0;
+    if(msg.GetArgument(0, 2, &temp0))
+      {
+      op->SetPreserveRenderableInputs(temp0);
+      return 1;
+      }
+    }
+  if (!strcmp("GetPreserveRenderableInputs",method) && msg.GetNumberOfArguments(0) == 2)
+    {
+    bool   temp20;
+      {
+      temp20 = (op)->GetPreserveRenderableInputs();
+      resultStream.Reset();
+      resultStream << vtkClientServerStream::Reply << temp20 << vtkClientServerStream::End;
+      return 1;
+      }
+    }
+  if (!strcmp("PreserveRenderableInputsOn",method) && msg.GetNumberOfArguments(0) == 2)
+    {
+      {
+      op->PreserveRenderableInputsOn();
+      return 1;
+      }
+    }
+  if (!strcmp("PreserveRenderableInputsOff",method) && msg.GetNumberOfArguments(0) == 2)
+    {
+      {
+      op->PreserveRenderableInputsOff();
+      return 1;
+      }
+    }
+  if (!strcmp("SetOmitSidesForRenderableInputs",method) && msg.GetNumberOfArguments(0) == 3)
+    {
+    bool   temp0;
+    if(msg.GetArgument(0, 2, &temp0))
+      {
+      op->SetOmitSidesForRenderableInputs(temp0);
+      return 1;
+      }
+    }
+  if (!strcmp("GetOmitSidesForRenderableInputs",method) && msg.GetNumberOfArguments(0) == 2)
+    {
+    bool   temp20;
+      {
+      temp20 = (op)->GetOmitSidesForRenderableInputs();
+      resultStream.Reset();
+      resultStream << vtkClientServerStream::Reply << temp20 << vtkClientServerStream::End;
+      return 1;
+      }
+    }
+  if (!strcmp("OmitSidesForRenderableInputsOn",method) && msg.GetNumberOfArguments(0) == 2)
+    {
+      {
+      op->OmitSidesForRenderableInputsOn();
+      return 1;
+      }
+    }
+  if (!strcmp("OmitSidesForRenderableInputsOff",method) && msg.GetNumberOfArguments(0) == 2)
+    {
+      {
+      op->OmitSidesForRenderableInputsOff();
+      return 1;
+      }
+    }
+  if (!strcmp("SetOutputDimensionControl",method) && msg.GetNumberOfArguments(0) == 3)
+    {
+    int      temp0;
+    if(msg.GetArgument(0, 2, &temp0))
+      {
+      op->SetOutputDimensionControl(temp0);
+      return 1;
+      }
+    }
+  if (!strcmp("GetOutputDimensionControl",method) && msg.GetNumberOfArguments(0) == 2)
+    {
+    int      temp20;
+      {
+      temp20 = (op)->GetOutputDimensionControl();
+      resultStream.Reset();
+      resultStream << vtkClientServerStream::Reply << temp20 << vtkClientServerStream::End;
+      return 1;
+      }
+    }
+
+  {
+    const char* commandName = "vtkCellGridAlgorithm";
+    if (arlu->HasCommandFunction(commandName) &&
+        arlu->CallCommandFunction(commandName, op, method, msg, resultStream)) { return 1; }
+  }
+  if(resultStream.GetNumberOfMessages() > 0 &&
+     resultStream.GetCommand(0) == vtkClientServerStream::Error &&
+     resultStream.GetNumberOfArguments(0) > 1)
+    {
+    /* A superclass wrapper prepared a special message. */
+    return 0;
+    }
+  vtkOStrStreamWrapper vtkmsg;
+  vtkmsg << "Object type: vtkCellGridComputeSides, could not find requested method: \""
+         << method << "\"\nor the method was called with incorrect arguments.\n";
+  resultStream.Reset();
+  resultStream << vtkClientServerStream::Error
+               << vtkmsg.str() << vtkClientServerStream::End;
+  vtkmsg.rdbuf()->freeze(0);
+  return 0;
+}
+
+
+//-------------------------------------------------------------------------auto
+extern "C"
+{
+VTK_ABI_HIDDEN void vtkCellGridComputeSides_Init(vtkClientServerInterpreter* csi)
+{
+  static vtkClientServerInterpreter* last = nullptr;
+  if(last != csi)
+    {
+    last = csi;
+    csi->AddNewInstanceFunction("vtkCellGridComputeSides", vtkCellGridComputeSidesClientServerNewCommand);
+    csi->AddCommandFunction("vtkCellGridComputeSides", vtkCellGridComputeSidesCommand);
+    }
+}
+}

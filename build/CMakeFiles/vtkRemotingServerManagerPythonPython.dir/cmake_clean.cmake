@@ -1,0 +1,21 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/vtkRemotingServerManagerPythonPython.dir/CMakeFiles/vtkRemotingServerManagerPythonPython/vtkPVPythonAlgorithmPluginPython.cxx.o"
+  "CMakeFiles/vtkRemotingServerManagerPythonPython.dir/CMakeFiles/vtkRemotingServerManagerPythonPython/vtkPVPythonAlgorithmPluginPython.cxx.o.d"
+  "CMakeFiles/vtkRemotingServerManagerPythonPython.dir/CMakeFiles/vtkRemotingServerManagerPythonPython/vtkSIPythonSourceProxyPython.cxx.o"
+  "CMakeFiles/vtkRemotingServerManagerPythonPython.dir/CMakeFiles/vtkRemotingServerManagerPythonPython/vtkSIPythonSourceProxyPython.cxx.o.d"
+  "CMakeFiles/vtkRemotingServerManagerPythonPython.dir/CMakeFiles/vtkRemotingServerManagerPythonPythonPython/vtkRemotingServerManagerPythonPythonInit.cxx.o"
+  "CMakeFiles/vtkRemotingServerManagerPythonPython.dir/CMakeFiles/vtkRemotingServerManagerPythonPythonPython/vtkRemotingServerManagerPythonPythonInit.cxx.o.d"
+  "CMakeFiles/vtkRemotingServerManagerPythonPython.dir/CMakeFiles/vtkRemotingServerManagerPythonPythonPython/vtkRemotingServerManagerPythonPythonInitImpl.cxx.o"
+  "CMakeFiles/vtkRemotingServerManagerPythonPython.dir/CMakeFiles/vtkRemotingServerManagerPythonPythonPython/vtkRemotingServerManagerPythonPythonInitImpl.cxx.o.d"
+  "CMakeFiles/vtkRemotingServerManagerPythonPython/vtkPVPythonAlgorithmPluginPython.cxx"
+  "CMakeFiles/vtkRemotingServerManagerPythonPython/vtkSIPythonSourceProxyPython.cxx"
+  "CMakeFiles/vtkRemotingServerManagerPythonPythonPython/vtkRemotingServerManagerPythonPythonInit.cxx"
+  "CMakeFiles/vtkRemotingServerManagerPythonPythonPython/vtkRemotingServerManagerPythonPythonInitImpl.cxx"
+  "lib/python3.12/site-packages/paraview/modules/vtkRemotingServerManagerPython.pdb"
+  "lib/python3.12/site-packages/paraview/modules/vtkRemotingServerManagerPython.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkRemotingServerManagerPythonPython.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

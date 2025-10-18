@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libvtkMomentFiltersCS.a CMakeFiles/vtkMomentFiltersCS.dir/CMakeFiles/vtkMomentFiltersCS/vtkMomentGlyphsClientServer.cxx.o CMakeFiles/vtkMomentFiltersCS.dir/CMakeFiles/vtkMomentFiltersCS/vtkMomentVectorsClientServer.cxx.o CMakeFiles/vtkMomentFiltersCS.dir/CMakeFiles/vtkMomentFiltersCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libvtkMomentFiltersCS.a

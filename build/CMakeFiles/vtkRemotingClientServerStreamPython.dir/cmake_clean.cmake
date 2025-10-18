@@ -1,0 +1,30 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/vtkRemotingClientServerStreamPython.dir/CMakeFiles/vtkRemotingClientServerStreamPython/vtkClientServerIDPython.cxx.o"
+  "CMakeFiles/vtkRemotingClientServerStreamPython.dir/CMakeFiles/vtkRemotingClientServerStreamPython/vtkClientServerIDPython.cxx.o.d"
+  "CMakeFiles/vtkRemotingClientServerStreamPython.dir/CMakeFiles/vtkRemotingClientServerStreamPython/vtkClientServerInterpreterInitializerPython.cxx.o"
+  "CMakeFiles/vtkRemotingClientServerStreamPython.dir/CMakeFiles/vtkRemotingClientServerStreamPython/vtkClientServerInterpreterInitializerPython.cxx.o.d"
+  "CMakeFiles/vtkRemotingClientServerStreamPython.dir/CMakeFiles/vtkRemotingClientServerStreamPython/vtkClientServerInterpreterPython.cxx.o"
+  "CMakeFiles/vtkRemotingClientServerStreamPython.dir/CMakeFiles/vtkRemotingClientServerStreamPython/vtkClientServerInterpreterPython.cxx.o.d"
+  "CMakeFiles/vtkRemotingClientServerStreamPython.dir/CMakeFiles/vtkRemotingClientServerStreamPython/vtkClientServerStreamInstantiatorPython.cxx.o"
+  "CMakeFiles/vtkRemotingClientServerStreamPython.dir/CMakeFiles/vtkRemotingClientServerStreamPython/vtkClientServerStreamInstantiatorPython.cxx.o.d"
+  "CMakeFiles/vtkRemotingClientServerStreamPython.dir/CMakeFiles/vtkRemotingClientServerStreamPython/vtkClientServerStreamPython.cxx.o"
+  "CMakeFiles/vtkRemotingClientServerStreamPython.dir/CMakeFiles/vtkRemotingClientServerStreamPython/vtkClientServerStreamPython.cxx.o.d"
+  "CMakeFiles/vtkRemotingClientServerStreamPython.dir/CMakeFiles/vtkRemotingClientServerStreamPythonPython/vtkRemotingClientServerStreamPythonInit.cxx.o"
+  "CMakeFiles/vtkRemotingClientServerStreamPython.dir/CMakeFiles/vtkRemotingClientServerStreamPythonPython/vtkRemotingClientServerStreamPythonInit.cxx.o.d"
+  "CMakeFiles/vtkRemotingClientServerStreamPython.dir/CMakeFiles/vtkRemotingClientServerStreamPythonPython/vtkRemotingClientServerStreamPythonInitImpl.cxx.o"
+  "CMakeFiles/vtkRemotingClientServerStreamPython.dir/CMakeFiles/vtkRemotingClientServerStreamPythonPython/vtkRemotingClientServerStreamPythonInitImpl.cxx.o.d"
+  "CMakeFiles/vtkRemotingClientServerStreamPython/vtkClientServerIDPython.cxx"
+  "CMakeFiles/vtkRemotingClientServerStreamPython/vtkClientServerInterpreterInitializerPython.cxx"
+  "CMakeFiles/vtkRemotingClientServerStreamPython/vtkClientServerInterpreterPython.cxx"
+  "CMakeFiles/vtkRemotingClientServerStreamPython/vtkClientServerStreamInstantiatorPython.cxx"
+  "CMakeFiles/vtkRemotingClientServerStreamPython/vtkClientServerStreamPython.cxx"
+  "CMakeFiles/vtkRemotingClientServerStreamPythonPython/vtkRemotingClientServerStreamPythonInit.cxx"
+  "CMakeFiles/vtkRemotingClientServerStreamPythonPython/vtkRemotingClientServerStreamPythonInitImpl.cxx"
+  "lib/python3.12/site-packages/paraview/modules/vtkRemotingClientServerStream.pdb"
+  "lib/python3.12/site-packages/paraview/modules/vtkRemotingClientServerStream.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkRemotingClientServerStreamPython.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

@@ -1,0 +1,6 @@
+vtkRemotingServerManagerPython
+vtkPVPythonAlgorithmPlugin
+vtkSIPythonSourceProxy
+DEPENDS
+paraview.modules.vtkRemotingClientServerStream
+paraview.modules.vtkRemotingServerManager

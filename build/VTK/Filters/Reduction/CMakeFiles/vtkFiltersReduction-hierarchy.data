@@ -1,0 +1,6 @@
+/home/ahmetd/BachelorThesis/paraview/VTK/Filters/Reduction/vtkToAffineArrayStrategy.h;vtkFiltersReduction
+/home/ahmetd/BachelorThesis/paraview/VTK/Filters/Reduction/vtkToConstantArrayStrategy.h;vtkFiltersReduction
+/home/ahmetd/BachelorThesis/paraview/VTK/Filters/Reduction/vtkToImplicitArrayFilter.h;vtkFiltersReduction
+/home/ahmetd/BachelorThesis/paraview/VTK/Filters/Reduction/vtkToImplicitRamerDouglasPeuckerStrategy.h;vtkFiltersReduction
+/home/ahmetd/BachelorThesis/paraview/VTK/Filters/Reduction/vtkToImplicitStrategy.h;vtkFiltersReduction
+/home/ahmetd/BachelorThesis/paraview/VTK/Filters/Reduction/vtkToImplicitTypeErasureStrategy.h;vtkFiltersReduction

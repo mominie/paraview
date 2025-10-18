@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOIOSSCS.a CMakeFiles/vtkIOIOSSCS.dir/CMakeFiles/vtkIOIOSSCS/vtkIOSSReaderClientServer.cxx.o CMakeFiles/vtkIOIOSSCS.dir/CMakeFiles/vtkIOIOSSCS/vtkIOSSCellGridReaderClientServer.cxx.o CMakeFiles/vtkIOIOSSCS.dir/CMakeFiles/vtkIOIOSSCS/vtkIOSSWriterClientServer.cxx.o CMakeFiles/vtkIOIOSSCS.dir/CMakeFiles/vtkIOIOSSCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOIOSSCS.a

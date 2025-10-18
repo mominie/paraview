@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libvtkMooseXfemClipCS.a CMakeFiles/vtkMooseXfemClipCS.dir/CMakeFiles/vtkMooseXfemClipCS/vtkMooseXfemClipClientServer.cxx.o CMakeFiles/vtkMooseXfemClipCS.dir/CMakeFiles/vtkMooseXfemClipCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libvtkMooseXfemClipCS.a

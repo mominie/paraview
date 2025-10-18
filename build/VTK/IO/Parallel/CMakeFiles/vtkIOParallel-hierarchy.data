@@ -1,0 +1,9 @@
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Parallel/vtkEnSightWriter.h;vtkIOParallel
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Parallel/vtkMultiBlockPLOT3DReader.h;vtkIOParallel
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Parallel/vtkNek5000Reader.h;vtkIOParallel
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Parallel/vtkPChacoReader.h;vtkIOParallel
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Parallel/vtkPDataSetReader.h;vtkIOParallel
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Parallel/vtkPDataSetWriter.h;vtkIOParallel
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Parallel/vtkPImageWriter.h;vtkIOParallel
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Parallel/vtkPlot3DMetaReader.h;vtkIOParallel
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Parallel/vtkPOpenFOAMReader.h;vtkIOParallel

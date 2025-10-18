@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkPVVTKExtensionsIOImageCS.a CMakeFiles/vtkPVVTKExtensionsIOImageCS.dir/CMakeFiles/vtkPVVTKExtensionsIOImageCS/vtkImageFileSeriesReaderClientServer.cxx.o CMakeFiles/vtkPVVTKExtensionsIOImageCS.dir/CMakeFiles/vtkPVVTKExtensionsIOImageCS/vtkRawImageFileSeriesReaderClientServer.cxx.o CMakeFiles/vtkPVVTKExtensionsIOImageCS.dir/CMakeFiles/vtkPVVTKExtensionsIOImageCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkPVVTKExtensionsIOImageCS.a

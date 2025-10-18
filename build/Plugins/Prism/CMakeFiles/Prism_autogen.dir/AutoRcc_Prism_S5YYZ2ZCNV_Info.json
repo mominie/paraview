@@ -1,0 +1,23 @@
+{
+	"BUILD_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/Prism/Prism_autogen",
+	"CMAKE_BINARY_DIR" : "/home/ahmetd/BachelorThesis/paraview/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/Prism",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/ahmetd/BachelorThesis/paraview/Plugins/Prism",
+	"CMAKE_SOURCE_DIR" : "/home/ahmetd/BachelorThesis/paraview",
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/Prism/Prism_autogen/include",
+	"INPUTS" : 
+	[
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/Prism/Resources/SESAMEConversions.xml"
+	],
+	"LOCK_FILE" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/Prism/CMakeFiles/Prism_autogen.dir/AutoRcc_Prism_S5YYZ2ZCNV_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "Prism" ],
+	"OUTPUT_CHECKSUM" : "S5YYZ2ZCNV",
+	"OUTPUT_NAME" : "qrc_Prism.cpp",
+	"RCC_EXECUTABLE" : "/usr/lib/qt6/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/Prism/CMakeFiles/Prism_autogen.dir/AutoRcc_Prism_S5YYZ2ZCNV_Used.txt",
+	"SOURCE" : "/home/ahmetd/BachelorThesis/paraview/Plugins/Prism/Resources/Prism.qrc",
+	"VERBOSITY" : 0
+}

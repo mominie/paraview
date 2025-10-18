@@ -1,0 +1,12 @@
+/home/ahmetd/BachelorThesis/paraview/VTK/Imaging/Color/vtkImageHSIToRGB.h;vtkImagingColor
+/home/ahmetd/BachelorThesis/paraview/VTK/Imaging/Color/vtkImageHSVToRGB.h;vtkImagingColor
+/home/ahmetd/BachelorThesis/paraview/VTK/Imaging/Color/vtkImageLuminance.h;vtkImagingColor
+/home/ahmetd/BachelorThesis/paraview/VTK/Imaging/Color/vtkImageMapToRGBA.h;vtkImagingColor
+/home/ahmetd/BachelorThesis/paraview/VTK/Imaging/Color/vtkImageMapToWindowLevelColors.h;vtkImagingColor
+/home/ahmetd/BachelorThesis/paraview/VTK/Imaging/Color/vtkImageQuantizeRGBToIndex.h;vtkImagingColor
+/home/ahmetd/BachelorThesis/paraview/VTK/Imaging/Color/vtkImageRGBToHSI.h;vtkImagingColor
+/home/ahmetd/BachelorThesis/paraview/VTK/Imaging/Color/vtkImageRGBToHSV.h;vtkImagingColor
+/home/ahmetd/BachelorThesis/paraview/VTK/Imaging/Color/vtkImageRGBToXYZ.h;vtkImagingColor
+/home/ahmetd/BachelorThesis/paraview/VTK/Imaging/Color/vtkImageRGBToYIQ.h;vtkImagingColor
+/home/ahmetd/BachelorThesis/paraview/VTK/Imaging/Color/vtkImageXYZToLAB.h;vtkImagingColor
+/home/ahmetd/BachelorThesis/paraview/VTK/Imaging/Color/vtkImageYIQToRGB.h;vtkImagingColor

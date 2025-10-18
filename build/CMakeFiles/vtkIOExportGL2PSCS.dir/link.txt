@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOExportGL2PSCS.a CMakeFiles/vtkIOExportGL2PSCS.dir/CMakeFiles/vtkIOExportGL2PSCS/vtkGL2PSExporterClientServer.cxx.o CMakeFiles/vtkIOExportGL2PSCS.dir/CMakeFiles/vtkIOExportGL2PSCS/vtkOpenGLGL2PSExporterClientServer.cxx.o CMakeFiles/vtkIOExportGL2PSCS.dir/CMakeFiles/vtkIOExportGL2PSCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOExportGL2PSCS.a

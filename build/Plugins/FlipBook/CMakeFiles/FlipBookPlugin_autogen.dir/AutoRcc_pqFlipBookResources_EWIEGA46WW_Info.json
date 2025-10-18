@@ -1,0 +1,30 @@
+{
+	"BUILD_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/FlipBook/FlipBookPlugin_autogen",
+	"CMAKE_BINARY_DIR" : "/home/ahmetd/BachelorThesis/paraview/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/FlipBook",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/ahmetd/BachelorThesis/paraview/Plugins/FlipBook",
+	"CMAKE_SOURCE_DIR" : "/home/ahmetd/BachelorThesis/paraview",
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/FlipBook/FlipBookPlugin_autogen/include",
+	"INPUTS" : 
+	[
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/FlipBook/Icons/pqFlipBookPlay@2x.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/FlipBook/Icons/pqFlipBook@2x.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/FlipBook/Icons/pqFlipBookPlay.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/FlipBook/Icons/pqFlipBookPause@2x.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/FlipBook/Icons/pqFlipBook.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/FlipBook/Icons/pqFlipBookPause.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/FlipBook/Icons/pqFlipBookForward@2x.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/FlipBook/Icons/pqFlipBookForward.png"
+	],
+	"LOCK_FILE" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/FlipBook/CMakeFiles/FlipBookPlugin_autogen.dir/AutoRcc_pqFlipBookResources_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "pqFlipBookResources" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_pqFlipBookResources.cpp",
+	"RCC_EXECUTABLE" : "/usr/lib/qt6/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/FlipBook/CMakeFiles/FlipBookPlugin_autogen.dir/AutoRcc_pqFlipBookResources_EWIEGA46WW_Used.txt",
+	"SOURCE" : "/home/ahmetd/BachelorThesis/paraview/Plugins/FlipBook/pqFlipBookResources.qrc",
+	"VERBOSITY" : 0
+}

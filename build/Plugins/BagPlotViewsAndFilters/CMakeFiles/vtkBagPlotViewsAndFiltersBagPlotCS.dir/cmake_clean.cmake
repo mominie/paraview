@@ -1,0 +1,29 @@
+file(REMOVE_RECURSE
+  "../../lib/libvtkBagPlotViewsAndFiltersBagPlotCS.a"
+  "../../lib/libvtkBagPlotViewsAndFiltersBagPlotCS.pdb"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS.dir/CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS/vtkPVBagChartRepresentationClientServer.cxx.o"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS.dir/CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS/vtkPVBagChartRepresentationClientServer.cxx.o.d"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS.dir/CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS/vtkPVBagPlotMatrixRepresentationClientServer.cxx.o"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS.dir/CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS/vtkPVBagPlotMatrixRepresentationClientServer.cxx.o.d"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS.dir/CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS/vtkPVBagPlotMatrixViewClientServer.cxx.o"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS.dir/CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS/vtkPVBagPlotMatrixViewClientServer.cxx.o.d"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS.dir/CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS/vtkPVExtractBagPlotsClientServer.cxx.o"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS.dir/CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS/vtkPVExtractBagPlotsClientServer.cxx.o.d"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS.dir/CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS/vtkSMBagChartSeriesListDomainClientServer.cxx.o"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS.dir/CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS/vtkSMBagChartSeriesListDomainClientServer.cxx.o.d"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS.dir/CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS/vtkSMFunctionalBagChartSeriesSelectionDomainClientServer.cxx.o"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS.dir/CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS/vtkSMFunctionalBagChartSeriesSelectionDomainClientServer.cxx.o.d"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS.dir/CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCSInit.cxx.o"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS.dir/CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCSInit.cxx.o.d"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS/vtkPVBagChartRepresentationClientServer.cxx"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS/vtkPVBagPlotMatrixRepresentationClientServer.cxx"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS/vtkPVBagPlotMatrixViewClientServer.cxx"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS/vtkPVExtractBagPlotsClientServer.cxx"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS/vtkSMBagChartSeriesListDomainClientServer.cxx"
+  "CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS/vtkSMFunctionalBagChartSeriesSelectionDomainClientServer.cxx"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkBagPlotViewsAndFiltersBagPlotCS.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

@@ -1,0 +1,21 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersParallelPython/vtkPVGenerateProcessIdsPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersParallelPython/vtkPVGenerateProcessIdsPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersParallelPython/vtkPVRemoveGhostsPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersParallelPython/vtkPVRemoveGhostsPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersParallelPythonPython/vtkPVVTKExtensionsFiltersParallelPythonInit.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersParallelPythonPython/vtkPVVTKExtensionsFiltersParallelPythonInit.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersParallelPythonPython/vtkPVVTKExtensionsFiltersParallelPythonInitImpl.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersParallelPythonPython/vtkPVVTKExtensionsFiltersParallelPythonInitImpl.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelPython/vtkPVGenerateProcessIdsPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelPython/vtkPVRemoveGhostsPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelPythonPython/vtkPVVTKExtensionsFiltersParallelPythonInit.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersParallelPythonPython/vtkPVVTKExtensionsFiltersParallelPythonInitImpl.cxx"
+  "lib/python3.12/site-packages/paraview/modules/vtkPVVTKExtensionsFiltersParallel.pdb"
+  "lib/python3.12/site-packages/paraview/modules/vtkPVVTKExtensionsFiltersParallel.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkPVVTKExtensionsFiltersParallelPython.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

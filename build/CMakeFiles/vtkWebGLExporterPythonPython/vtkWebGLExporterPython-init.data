@@ -1,0 +1,10 @@
+vtkWebGLExporter
+vtkPVWebGLExporter
+vtkWebGLDataSet
+vtkWebGLExporter
+vtkWebGLObject
+vtkWebGLPolyData
+vtkWebGLWidget
+DEPENDS
+vtkmodules.vtkCommonCore
+vtkmodules.vtkIOExport

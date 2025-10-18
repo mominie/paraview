@@ -1,0 +1,6 @@
+vtkIOParallelExodus
+vtkPExodusIIReader
+vtkPExodusIIWriter
+DEPENDS
+vtkmodules.vtkCommonCore
+vtkmodules.vtkIOExodus

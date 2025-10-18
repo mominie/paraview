@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkAcceleratorsVTKmDataModelCS.a CMakeFiles/vtkAcceleratorsVTKmDataModelCS.dir/CMakeFiles/vtkAcceleratorsVTKmDataModelCS/vtkmConfigDataModelClientServer.cxx.o CMakeFiles/vtkAcceleratorsVTKmDataModelCS.dir/CMakeFiles/vtkAcceleratorsVTKmDataModelCS/vtkmDataSetClientServer.cxx.o CMakeFiles/vtkAcceleratorsVTKmDataModelCS.dir/CMakeFiles/vtkAcceleratorsVTKmDataModelCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkAcceleratorsVTKmDataModelCS.a

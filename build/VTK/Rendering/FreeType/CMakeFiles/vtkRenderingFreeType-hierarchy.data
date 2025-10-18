@@ -1,0 +1,7 @@
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/FreeType/vtkFreeTypeStringToImage.h;vtkRenderingFreeType
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/FreeType/vtkFreeTypeTools.h;vtkRenderingFreeType
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/FreeType/vtkMathTextFreeTypeTextRenderer.h;vtkRenderingFreeType
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/FreeType/vtkMathTextUtilities.h;vtkRenderingFreeType
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/FreeType/vtkScaledTextActor.h;vtkRenderingFreeType
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/FreeType/vtkTextRendererStringToImage.h;vtkRenderingFreeType
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/FreeType/vtkVectorText.h;vtkRenderingFreeType

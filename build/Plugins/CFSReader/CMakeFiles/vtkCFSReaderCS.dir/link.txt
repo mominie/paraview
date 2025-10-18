@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libvtkCFSReaderCS.a CMakeFiles/vtkCFSReaderCS.dir/CMakeFiles/vtkCFSReaderCS/vtkCFSReaderClientServer.cxx.o CMakeFiles/vtkCFSReaderCS.dir/CMakeFiles/vtkCFSReaderCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libvtkCFSReaderCS.a

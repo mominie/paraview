@@ -1,0 +1,6 @@
+vtkPVVTKExtensionsFiltersFlowPaths
+vtkLegacyStreaklineFilter
+vtkLegacyParticlePathFilter
+DEPENDS
+vtkmodules.vtkFiltersFlowPaths
+paraview.modules.vtkPVVersioning

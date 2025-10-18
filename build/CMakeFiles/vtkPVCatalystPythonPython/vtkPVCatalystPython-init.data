@@ -1,0 +1,14 @@
+vtkPVCatalyst
+vtkCPConfig
+FortranAdaptorAPIMangling
+CAdaptorAPI
+vtkCPAdaptorAPI
+vtkCPCxxHelper
+vtkCPDataDescription
+vtkCPInputDataDescription
+vtkCPPipeline
+vtkCPProcessor
+vtkCPXMLPWriterPipeline
+FortranAdaptorAPI
+DEPENDS
+vtkmodules.vtkCommonCore

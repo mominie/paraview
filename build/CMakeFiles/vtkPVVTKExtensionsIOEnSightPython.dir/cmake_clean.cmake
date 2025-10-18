@@ -1,0 +1,36 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPEnSightGoldBinaryReaderPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPEnSightGoldBinaryReaderPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPEnSightGoldReaderPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPEnSightGoldReaderPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPEnSightReaderPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPEnSightReaderPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPGenericEnSightReaderPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPGenericEnSightReaderPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPVEnSightMasterServerReader2Python.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPVEnSightMasterServerReader2Python.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPVEnSightMasterServerReaderPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPVEnSightMasterServerReaderPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPVEnSightMasterServerTranslatorPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPVEnSightMasterServerTranslatorPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/CMakeFiles/vtkPVVTKExtensionsIOEnSightPythonPython/vtkPVVTKExtensionsIOEnSightPythonInit.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/CMakeFiles/vtkPVVTKExtensionsIOEnSightPythonPython/vtkPVVTKExtensionsIOEnSightPythonInit.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/CMakeFiles/vtkPVVTKExtensionsIOEnSightPythonPython/vtkPVVTKExtensionsIOEnSightPythonInitImpl.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/CMakeFiles/vtkPVVTKExtensionsIOEnSightPythonPython/vtkPVVTKExtensionsIOEnSightPythonInitImpl.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPEnSightGoldBinaryReaderPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPEnSightGoldReaderPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPEnSightReaderPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPGenericEnSightReaderPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPVEnSightMasterServerReader2Python.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPVEnSightMasterServerReaderPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPython/vtkPVEnSightMasterServerTranslatorPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPythonPython/vtkPVVTKExtensionsIOEnSightPythonInit.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsIOEnSightPythonPython/vtkPVVTKExtensionsIOEnSightPythonInitImpl.cxx"
+  "lib/python3.12/site-packages/paraview/modules/vtkPVVTKExtensionsIOEnSight.pdb"
+  "lib/python3.12/site-packages/paraview/modules/vtkPVVTKExtensionsIOEnSight.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkPVVTKExtensionsIOEnSightPython.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkRenderingCellGridCS.a CMakeFiles/vtkRenderingCellGridCS.dir/CMakeFiles/vtkRenderingCellGridCS/vtkDGRenderResponderClientServer.cxx.o CMakeFiles/vtkRenderingCellGridCS.dir/CMakeFiles/vtkRenderingCellGridCS/vtkOpenGLCellGridMapperClientServer.cxx.o CMakeFiles/vtkRenderingCellGridCS.dir/CMakeFiles/vtkRenderingCellGridCS/vtkRenderingCellGridClientServer.cxx.o CMakeFiles/vtkRenderingCellGridCS.dir/CMakeFiles/vtkRenderingCellGridCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkRenderingCellGridCS.a

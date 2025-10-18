@@ -1,0 +1,24 @@
+{
+	"BUILD_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Qt/Core/pqCore_autogen",
+	"CMAKE_BINARY_DIR" : "/home/ahmetd/BachelorThesis/paraview/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Qt/Core",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/ahmetd/BachelorThesis/paraview/Qt/Core",
+	"CMAKE_SOURCE_DIR" : "/home/ahmetd/BachelorThesis/paraview",
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Qt/Core/pqCore_autogen/include",
+	"INPUTS" : 
+	[
+		"/home/ahmetd/BachelorThesis/paraview/Qt/Core/Resources/Icons/pqDomain16.png",
+		"/home/ahmetd/BachelorThesis/paraview/Qt/Core/Resources/Icons/pqNetwork16.png"
+	],
+	"LOCK_FILE" : "/home/ahmetd/BachelorThesis/paraview/build/Qt/Core/CMakeFiles/pqCore_autogen.dir/AutoRcc_pqCore_S5YYZ2ZCNV_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "pqCore" ],
+	"OUTPUT_CHECKSUM" : "S5YYZ2ZCNV",
+	"OUTPUT_NAME" : "qrc_pqCore.cpp",
+	"RCC_EXECUTABLE" : "/usr/lib/qt6/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/ahmetd/BachelorThesis/paraview/build/Qt/Core/CMakeFiles/pqCore_autogen.dir/AutoRcc_pqCore_S5YYZ2ZCNV_Used.txt",
+	"SOURCE" : "/home/ahmetd/BachelorThesis/paraview/Qt/Core/Resources/pqCore.qrc",
+	"VERBOSITY" : 0
+}

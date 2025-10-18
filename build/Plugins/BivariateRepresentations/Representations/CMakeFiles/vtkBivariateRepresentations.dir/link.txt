@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../../lib/paraview-5.13/plugins/BivariateRepresentations/libvtkBivariateRepresentations.a CMakeFiles/vtkBivariateRepresentations.dir/vtkBivariateNoiseMapper.cxx.o CMakeFiles/vtkBivariateRepresentations.dir/vtkBivariateNoiseRepresentation.cxx.o CMakeFiles/vtkBivariateRepresentations.dir/vtkBivariateTextureRepresentation.cxx.o CMakeFiles/vtkBivariateRepresentations.dir/vtkOpenGLBivariateNoiseMapperDelegator.cxx.o
+/usr/bin/ranlib ../../../lib/paraview-5.13/plugins/BivariateRepresentations/libvtkBivariateRepresentations.a

@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -O3 -DNDEBUG -Wl,-lc -shared -Wl,-soname,libvtkpugixml-pv5.13.so.1 -o ../../../../lib/libvtkpugixml-pv5.13.so.5.13 CMakeFiles/pugixml.dir/src/pugixml.cpp.o  -Wl,-rpath,::::::: 

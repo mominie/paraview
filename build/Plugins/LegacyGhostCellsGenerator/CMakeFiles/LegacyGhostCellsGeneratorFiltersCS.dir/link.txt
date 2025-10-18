@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libLegacyGhostCellsGeneratorFiltersCS.a CMakeFiles/LegacyGhostCellsGeneratorFiltersCS.dir/CMakeFiles/LegacyGhostCellsGeneratorFiltersCS/vtkUnstructuredGridGhostCellsGeneratorClientServer.cxx.o CMakeFiles/LegacyGhostCellsGeneratorFiltersCS.dir/CMakeFiles/LegacyGhostCellsGeneratorFiltersCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libLegacyGhostCellsGeneratorFiltersCS.a

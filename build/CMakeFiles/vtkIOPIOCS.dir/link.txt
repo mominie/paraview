@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOPIOCS.a CMakeFiles/vtkIOPIOCS.dir/CMakeFiles/vtkIOPIOCS/vtkPIOReaderClientServer.cxx.o CMakeFiles/vtkIOPIOCS.dir/CMakeFiles/vtkIOPIOCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOPIOCS.a

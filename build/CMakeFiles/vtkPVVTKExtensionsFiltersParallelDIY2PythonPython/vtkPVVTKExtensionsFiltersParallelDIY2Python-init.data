@@ -1,0 +1,11 @@
+vtkPVVTKExtensionsFiltersParallelDIY2
+vtkPVGenerateGlobalIds
+vtkPVGhostCellsGenerator
+vtkPVProbeLineFilter
+DEPENDS
+vtkmodules.vtkCommonCore
+vtkmodules.vtkCommonDataModel
+vtkmodules.vtkCommonExecutionModel
+vtkmodules.vtkFiltersGeneral
+vtkmodules.vtkFiltersParallelDIY2
+paraview.modules.vtkPVVTKExtensionsFiltersGeneral

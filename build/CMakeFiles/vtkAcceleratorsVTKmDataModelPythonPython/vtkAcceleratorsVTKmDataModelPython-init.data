@@ -1,0 +1,7 @@
+vtkAcceleratorsVTKmDataModel
+vtkmConfigDataModel
+vtkmDataSet
+DEPENDS
+vtkmodules.vtkAcceleratorsVTKmCore
+vtkmodules.vtkCommonCore
+vtkmodules.vtkCommonDataModel

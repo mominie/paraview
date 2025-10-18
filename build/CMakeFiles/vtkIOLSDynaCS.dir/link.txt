@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOLSDynaCS.a CMakeFiles/vtkIOLSDynaCS.dir/CMakeFiles/vtkIOLSDynaCS/LSDynaFamilyClientServer.cxx.o CMakeFiles/vtkIOLSDynaCS.dir/CMakeFiles/vtkIOLSDynaCS/LSDynaMetaDataClientServer.cxx.o CMakeFiles/vtkIOLSDynaCS.dir/CMakeFiles/vtkIOLSDynaCS/vtkLSDynaReaderClientServer.cxx.o CMakeFiles/vtkIOLSDynaCS.dir/CMakeFiles/vtkIOLSDynaCS/vtkLSDynaSummaryParserClientServer.cxx.o CMakeFiles/vtkIOLSDynaCS.dir/CMakeFiles/vtkIOLSDynaCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOLSDynaCS.a

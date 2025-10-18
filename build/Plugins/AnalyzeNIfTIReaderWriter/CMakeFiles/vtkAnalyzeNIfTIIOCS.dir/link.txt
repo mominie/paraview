@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libvtkAnalyzeNIfTIIOCS.a CMakeFiles/vtkAnalyzeNIfTIIOCS.dir/CMakeFiles/vtkAnalyzeNIfTIIOCS/vtkAnalyzeReaderClientServer.cxx.o CMakeFiles/vtkAnalyzeNIfTIIOCS.dir/CMakeFiles/vtkAnalyzeNIfTIIOCS/vtkAnalyzeWriterClientServer.cxx.o CMakeFiles/vtkAnalyzeNIfTIIOCS.dir/CMakeFiles/vtkAnalyzeNIfTIIOCS/vtkNIfTIReaderClientServer.cxx.o CMakeFiles/vtkAnalyzeNIfTIIOCS.dir/CMakeFiles/vtkAnalyzeNIfTIIOCS/vtkNIfTIWriterClientServer.cxx.o CMakeFiles/vtkAnalyzeNIfTIIOCS.dir/CMakeFiles/vtkAnalyzeNIfTIIOCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libvtkAnalyzeNIfTIIOCS.a

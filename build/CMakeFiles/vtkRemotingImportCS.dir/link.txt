@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkRemotingImportCS.a CMakeFiles/vtkRemotingImportCS.dir/CMakeFiles/vtkRemotingImportCS/vtkSIImporterProxyClientServer.cxx.o CMakeFiles/vtkRemotingImportCS.dir/CMakeFiles/vtkRemotingImportCS/vtkSMImporterProxyClientServer.cxx.o CMakeFiles/vtkRemotingImportCS.dir/CMakeFiles/vtkRemotingImportCS/vtkSMImporterFactoryClientServer.cxx.o CMakeFiles/vtkRemotingImportCS.dir/CMakeFiles/vtkRemotingImportCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkRemotingImportCS.a

@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOHDFCS.a CMakeFiles/vtkIOHDFCS.dir/CMakeFiles/vtkIOHDFCS/vtkHDFReaderClientServer.cxx.o CMakeFiles/vtkIOHDFCS.dir/CMakeFiles/vtkIOHDFCS/vtkHDFWriterClientServer.cxx.o CMakeFiles/vtkIOHDFCS.dir/CMakeFiles/vtkIOHDFCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOHDFCS.a

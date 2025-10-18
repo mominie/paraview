@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libvtkNonOrthogonalSourcesCS.a CMakeFiles/vtkNonOrthogonalSourcesCS.dir/CMakeFiles/vtkNonOrthogonalSourcesCS/vtkShearedWaveletSourceClientServer.cxx.o CMakeFiles/vtkNonOrthogonalSourcesCS.dir/CMakeFiles/vtkNonOrthogonalSourcesCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libvtkNonOrthogonalSourcesCS.a

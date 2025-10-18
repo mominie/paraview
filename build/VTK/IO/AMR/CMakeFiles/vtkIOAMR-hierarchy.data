@@ -1,0 +1,10 @@
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/AMR/vtkAMRBaseParticlesReader.h;vtkIOAMR
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/AMR/vtkAMRBaseReader.h;vtkIOAMR
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/AMR/vtkAMRDataSetCache.h;vtkIOAMR
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/AMR/vtkAMREnzoParticlesReader.h;vtkIOAMR
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/AMR/vtkAMREnzoReader.h;vtkIOAMR
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/AMR/vtkAMReXGridReader.h;vtkIOAMR
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/AMR/vtkAMReXParticlesReader.h;vtkIOAMR
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/AMR/vtkAMRFlashParticlesReader.h;vtkIOAMR
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/AMR/vtkAMRFlashReader.h;vtkIOAMR
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/AMR/vtkAMRVelodyneReader.h;vtkIOAMR

@@ -1,0 +1,18 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPythonPython/vtkPythonSelectorPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPythonPython/vtkPythonSelectorPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPythonPythonPython/vtkPVVTKExtensionsExtractionPythonPythonInit.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPythonPythonPython/vtkPVVTKExtensionsExtractionPythonPythonInit.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPythonPythonPython/vtkPVVTKExtensionsExtractionPythonPythonInitImpl.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPythonPython.dir/CMakeFiles/vtkPVVTKExtensionsExtractionPythonPythonPython/vtkPVVTKExtensionsExtractionPythonPythonInitImpl.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPythonPython/vtkPythonSelectorPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPythonPythonPython/vtkPVVTKExtensionsExtractionPythonPythonInit.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsExtractionPythonPythonPython/vtkPVVTKExtensionsExtractionPythonPythonInitImpl.cxx"
+  "lib/python3.12/site-packages/paraview/modules/vtkPVVTKExtensionsExtractionPython.pdb"
+  "lib/python3.12/site-packages/paraview/modules/vtkPVVTKExtensionsExtractionPython.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkPVVTKExtensionsExtractionPythonPython.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

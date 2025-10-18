@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOParallelLSDynaCS.a CMakeFiles/vtkIOParallelLSDynaCS.dir/CMakeFiles/vtkIOParallelLSDynaCS/vtkPLSDynaReaderClientServer.cxx.o CMakeFiles/vtkIOParallelLSDynaCS.dir/CMakeFiles/vtkIOParallelLSDynaCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOParallelLSDynaCS.a

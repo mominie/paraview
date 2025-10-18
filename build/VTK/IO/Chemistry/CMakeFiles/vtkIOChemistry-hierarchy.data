@@ -1,0 +1,9 @@
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Chemistry/vtkCMLMoleculeReader.h;vtkIOChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Chemistry/vtkGaussianCubeReader.h;vtkIOChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Chemistry/vtkGaussianCubeReader2.h;vtkIOChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Chemistry/vtkMoleculeReaderBase.h;vtkIOChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Chemistry/vtkPDBReader.h;vtkIOChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Chemistry/vtkVASPAnimationReader.h;vtkIOChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Chemistry/vtkVASPTessellationReader.h;vtkIOChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Chemistry/vtkXYZMolReader.h;vtkIOChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Chemistry/vtkXYZMolReader2.h;vtkIOChemistry

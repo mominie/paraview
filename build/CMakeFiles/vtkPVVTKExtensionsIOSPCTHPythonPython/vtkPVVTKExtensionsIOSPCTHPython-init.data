@@ -1,0 +1,10 @@
+vtkPVVTKExtensionsIOSPCTH
+vtkSpyPlotBlock
+vtkSpyPlotFileSeriesReader
+vtkSpyPlotHistoryReader
+vtkSpyPlotIStream
+vtkSpyPlotReader
+vtkSpyPlotReaderMap
+vtkSpyPlotUniReader
+DEPENDS
+paraview.modules.vtkPVVTKExtensionsIOCore

@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkRenderingVolumeAMRCS.a CMakeFiles/vtkRenderingVolumeAMRCS.dir/CMakeFiles/vtkRenderingVolumeAMRCS/vtkAMRVolumeMapperClientServer.cxx.o CMakeFiles/vtkRenderingVolumeAMRCS.dir/CMakeFiles/vtkRenderingVolumeAMRCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkRenderingVolumeAMRCS.a

@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOH5partCS.a CMakeFiles/vtkIOH5partCS.dir/CMakeFiles/vtkIOH5partCS/vtkH5PartReaderClientServer.cxx.o CMakeFiles/vtkIOH5partCS.dir/CMakeFiles/vtkIOH5partCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOH5partCS.a

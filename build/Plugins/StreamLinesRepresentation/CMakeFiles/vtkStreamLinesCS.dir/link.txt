@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libvtkStreamLinesCS.a CMakeFiles/vtkStreamLinesCS.dir/CMakeFiles/vtkStreamLinesCS/vtkStreamLinesMapperClientServer.cxx.o CMakeFiles/vtkStreamLinesCS.dir/CMakeFiles/vtkStreamLinesCS/vtkStreamLinesRepresentationClientServer.cxx.o CMakeFiles/vtkStreamLinesCS.dir/CMakeFiles/vtkStreamLinesCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libvtkStreamLinesCS.a

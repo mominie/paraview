@@ -1,0 +1,21 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPython/vtkLegacyParticlePathFilterPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPython/vtkLegacyParticlePathFilterPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPython/vtkLegacyStreaklineFilterPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPython/vtkLegacyStreaklineFilterPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPythonPython/vtkPVVTKExtensionsFiltersFlowPathsPythonInit.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPythonPython/vtkPVVTKExtensionsFiltersFlowPathsPythonInit.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPythonPython/vtkPVVTKExtensionsFiltersFlowPathsPythonInitImpl.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPython.dir/CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPythonPython/vtkPVVTKExtensionsFiltersFlowPathsPythonInitImpl.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPython/vtkLegacyParticlePathFilterPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPython/vtkLegacyStreaklineFilterPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPythonPython/vtkPVVTKExtensionsFiltersFlowPathsPythonInit.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPythonPython/vtkPVVTKExtensionsFiltersFlowPathsPythonInitImpl.cxx"
+  "lib/python3.12/site-packages/paraview/modules/vtkPVVTKExtensionsFiltersFlowPaths.pdb"
+  "lib/python3.12/site-packages/paraview/modules/vtkPVVTKExtensionsFiltersFlowPaths.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkPVVTKExtensionsFiltersFlowPathsPython.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMRBaseParticlesReaderClientServer.cxx.o"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMRBaseParticlesReaderClientServer.cxx.o.d"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMRBaseReaderClientServer.cxx.o"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMRBaseReaderClientServer.cxx.o.d"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMRDataSetCacheClientServer.cxx.o"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMRDataSetCacheClientServer.cxx.o.d"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMREnzoParticlesReaderClientServer.cxx.o"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMREnzoParticlesReaderClientServer.cxx.o.d"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMREnzoReaderClientServer.cxx.o"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMREnzoReaderClientServer.cxx.o.d"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMRFlashParticlesReaderClientServer.cxx.o"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMRFlashParticlesReaderClientServer.cxx.o.d"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMRFlashReaderClientServer.cxx.o"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMRFlashReaderClientServer.cxx.o.d"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMRVelodyneReaderClientServer.cxx.o"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMRVelodyneReaderClientServer.cxx.o.d"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMReXGridReaderClientServer.cxx.o"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMReXGridReaderClientServer.cxx.o.d"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMReXParticlesReaderClientServer.cxx.o"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCS/vtkAMReXParticlesReaderClientServer.cxx.o.d"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCSInit.cxx.o"
+  "CMakeFiles/vtkIOAMRCS.dir/CMakeFiles/vtkIOAMRCSInit.cxx.o.d"
+  "CMakeFiles/vtkIOAMRCS/vtkAMRBaseParticlesReaderClientServer.cxx"
+  "CMakeFiles/vtkIOAMRCS/vtkAMRBaseReaderClientServer.cxx"
+  "CMakeFiles/vtkIOAMRCS/vtkAMRDataSetCacheClientServer.cxx"
+  "CMakeFiles/vtkIOAMRCS/vtkAMREnzoParticlesReaderClientServer.cxx"
+  "CMakeFiles/vtkIOAMRCS/vtkAMREnzoReaderClientServer.cxx"
+  "CMakeFiles/vtkIOAMRCS/vtkAMRFlashParticlesReaderClientServer.cxx"
+  "CMakeFiles/vtkIOAMRCS/vtkAMRFlashReaderClientServer.cxx"
+  "CMakeFiles/vtkIOAMRCS/vtkAMRVelodyneReaderClientServer.cxx"
+  "CMakeFiles/vtkIOAMRCS/vtkAMReXGridReaderClientServer.cxx"
+  "CMakeFiles/vtkIOAMRCS/vtkAMReXParticlesReaderClientServer.cxx"
+  "lib/libvtkIOAMRCS.a"
+  "lib/libvtkIOAMRCS.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkIOAMRCS.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

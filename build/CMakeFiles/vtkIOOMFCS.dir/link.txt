@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOOMFCS.a CMakeFiles/vtkIOOMFCS.dir/CMakeFiles/vtkIOOMFCS/vtkOMFReaderClientServer.cxx.o CMakeFiles/vtkIOOMFCS.dir/CMakeFiles/vtkIOOMFCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOOMFCS.a

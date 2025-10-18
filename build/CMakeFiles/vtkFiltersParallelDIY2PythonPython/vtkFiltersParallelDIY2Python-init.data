@@ -1,0 +1,17 @@
+vtkFiltersParallelDIY2
+vtkAdaptiveResampleToImage
+vtkExtractSubsetWithSeed
+vtkGenerateGlobalIds
+vtkGhostCellsGenerator
+vtkNativePartitioningStrategy
+vtkOverlappingCellsDetector
+vtkPartitioningStrategy
+vtkPResampleToImage
+vtkPResampleWithDataSet
+vtkProbeLineFilter
+vtkRedistributeDataSetFilter
+vtkStitchImageDataWithGhosts
+DEPENDS
+vtkmodules.vtkCommonMath
+vtkmodules.vtkFiltersCore
+vtkmodules.vtkFiltersParallel

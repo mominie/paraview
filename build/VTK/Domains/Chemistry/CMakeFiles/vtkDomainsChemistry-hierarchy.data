@@ -1,0 +1,12 @@
+/home/ahmetd/BachelorThesis/paraview/VTK/Domains/Chemistry/vtkBlueObeliskData.h;vtkDomainsChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/Domains/Chemistry/vtkBlueObeliskDataParser.h;vtkDomainsChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/Domains/Chemistry/vtkMoleculeMapper.h;vtkDomainsChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/Domains/Chemistry/vtkMoleculeToAtomBallFilter.h;vtkDomainsChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/Domains/Chemistry/vtkMoleculeToBondStickFilter.h;vtkDomainsChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/Domains/Chemistry/vtkMoleculeToLinesFilter.h;vtkDomainsChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/Domains/Chemistry/vtkMoleculeToPolyDataFilter.h;vtkDomainsChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/Domains/Chemistry/vtkPeriodicTable.h;vtkDomainsChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/Domains/Chemistry/vtkPointSetToMoleculeFilter.h;vtkDomainsChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/Domains/Chemistry/vtkProgrammableElectronicData.h;vtkDomainsChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/Domains/Chemistry/vtkProteinRibbonFilter.h;vtkDomainsChemistry
+/home/ahmetd/BachelorThesis/paraview/VTK/Domains/Chemistry/vtkSimpleBondPerceiver.h;vtkDomainsChemistry

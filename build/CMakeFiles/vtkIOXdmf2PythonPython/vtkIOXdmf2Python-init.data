@@ -1,0 +1,10 @@
+vtkIOXdmf2
+vtkSILBuilder
+vtkXdmfDataArray
+vtkXdmfReader
+vtkXdmfWriter
+DEPENDS
+vtkmodules.vtkCommonCore
+vtkmodules.vtkCommonDataModel
+vtkmodules.vtkCommonExecutionModel
+vtkmodules.vtkIOLegacy

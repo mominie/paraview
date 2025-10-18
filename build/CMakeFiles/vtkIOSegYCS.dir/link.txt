@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOSegYCS.a CMakeFiles/vtkIOSegYCS.dir/CMakeFiles/vtkIOSegYCS/vtkSegYReaderClientServer.cxx.o CMakeFiles/vtkIOSegYCS.dir/CMakeFiles/vtkIOSegYCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOSegYCS.a

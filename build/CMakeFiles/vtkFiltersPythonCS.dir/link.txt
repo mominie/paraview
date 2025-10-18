@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkFiltersPythonCS.a CMakeFiles/vtkFiltersPythonCS.dir/CMakeFiles/vtkFiltersPythonCS/vtkPythonAlgorithmClientServer.cxx.o CMakeFiles/vtkFiltersPythonCS.dir/CMakeFiles/vtkFiltersPythonCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkFiltersPythonCS.a

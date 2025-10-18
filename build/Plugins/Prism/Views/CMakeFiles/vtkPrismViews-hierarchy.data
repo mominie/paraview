@@ -1,0 +1,5 @@
+/home/ahmetd/BachelorThesis/paraview/Plugins/Prism/Views/vtkPrismGeometryRepresentation.h;vtkPrismViews
+/home/ahmetd/BachelorThesis/paraview/Plugins/Prism/Views/vtkPrismGeometryRepresentationWithFaces.h;vtkPrismViews
+/home/ahmetd/BachelorThesis/paraview/Plugins/Prism/Views/vtkPrismSelectionRepresentation.h;vtkPrismViews
+/home/ahmetd/BachelorThesis/paraview/Plugins/Prism/Views/vtkPrismView.h;vtkPrismViews
+/home/ahmetd/BachelorThesis/paraview/Plugins/Prism/Views/vtkSMPrismViewProxy.h;vtkPrismViews

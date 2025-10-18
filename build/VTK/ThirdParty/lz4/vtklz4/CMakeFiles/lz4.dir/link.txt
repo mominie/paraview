@@ -1,0 +1,1 @@
+/usr/bin/cc -fPIC -O3 -DNDEBUG -Wl,-lc -shared -Wl,-soname,libvtklz4-pv5.13.so.1 -o ../../../../lib/libvtklz4-pv5.13.so.5.13 CMakeFiles/lz4.dir/lib/lz4.c.o CMakeFiles/lz4.dir/lib/lz4hc.c.o CMakeFiles/lz4.dir/lib/lz4frame.c.o CMakeFiles/lz4.dir/lib/xxhash.c.o  -Wl,-rpath,::::::: 

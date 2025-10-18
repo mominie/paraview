@@ -1,0 +1,34 @@
+{
+	"BUILD_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Qt/ApplicationComponents/pqApplicationComponents_autogen",
+	"CMAKE_BINARY_DIR" : "/home/ahmetd/BachelorThesis/paraview/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Qt/ApplicationComponents",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/ahmetd/BachelorThesis/paraview/Qt/ApplicationComponents",
+	"CMAKE_SOURCE_DIR" : "/home/ahmetd/BachelorThesis/paraview",
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Qt/ApplicationComponents/pqApplicationComponents_autogen/include",
+	"INPUTS" : 
+	[
+		"/home/ahmetd/BachelorThesis/paraview/Qt/ApplicationComponents/Resources/ExampleVisualizations/WaveletExample.pvsm",
+		"/home/ahmetd/BachelorThesis/paraview/Qt/ApplicationComponents/Resources/ExampleVisualizations/DiskOutRefExample.pvsm",
+		"/home/ahmetd/BachelorThesis/paraview/Qt/ApplicationComponents/Resources/ExampleVisualizations/CanExample.pvsm",
+		"/home/ahmetd/BachelorThesis/paraview/Qt/ApplicationComponents/Resources/ExampleVisualizations/TosExample.pvsm",
+		"/home/ahmetd/BachelorThesis/paraview/Qt/ApplicationComponents/Resources/ExampleVisualizations/HeadSQExample.pvsm",
+		"/home/ahmetd/BachelorThesis/paraview/Qt/ApplicationComponents/Resources/ExampleVisualizations/HotGasAnalysisExample.pvsm",
+		"/home/ahmetd/BachelorThesis/paraview/Qt/ApplicationComponents/Resources/Thumbnails/TosExample.png",
+		"/home/ahmetd/BachelorThesis/paraview/Qt/ApplicationComponents/Resources/Thumbnails/DiskOutRefExample.png",
+		"/home/ahmetd/BachelorThesis/paraview/Qt/ApplicationComponents/Resources/Thumbnails/CanExample.png",
+		"/home/ahmetd/BachelorThesis/paraview/Qt/ApplicationComponents/Resources/Thumbnails/HotGasAnalysisExample.png",
+		"/home/ahmetd/BachelorThesis/paraview/Qt/ApplicationComponents/Resources/Thumbnails/HeadSQExample.png",
+		"/home/ahmetd/BachelorThesis/paraview/Qt/ApplicationComponents/Resources/Thumbnails/WaveletExample.png"
+	],
+	"LOCK_FILE" : "/home/ahmetd/BachelorThesis/paraview/build/Qt/ApplicationComponents/CMakeFiles/pqApplicationComponents_autogen.dir/AutoRcc_pqApplicationComponents_S5YYZ2ZCNV_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "pqApplicationComponents" ],
+	"OUTPUT_CHECKSUM" : "S5YYZ2ZCNV",
+	"OUTPUT_NAME" : "qrc_pqApplicationComponents.cpp",
+	"RCC_EXECUTABLE" : "/usr/lib/qt6/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/ahmetd/BachelorThesis/paraview/build/Qt/ApplicationComponents/CMakeFiles/pqApplicationComponents_autogen.dir/AutoRcc_pqApplicationComponents_S5YYZ2ZCNV_Used.txt",
+	"SOURCE" : "/home/ahmetd/BachelorThesis/paraview/Qt/ApplicationComponents/Resources/pqApplicationComponents.qrc",
+	"VERBOSITY" : 0
+}

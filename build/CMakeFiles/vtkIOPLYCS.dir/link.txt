@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOPLYCS.a CMakeFiles/vtkIOPLYCS.dir/CMakeFiles/vtkIOPLYCS/vtkPLYClientServer.cxx.o CMakeFiles/vtkIOPLYCS.dir/CMakeFiles/vtkIOPLYCS/vtkPLYReaderClientServer.cxx.o CMakeFiles/vtkIOPLYCS.dir/CMakeFiles/vtkIOPLYCS/vtkPLYWriterClientServer.cxx.o CMakeFiles/vtkIOPLYCS.dir/CMakeFiles/vtkIOPLYCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOPLYCS.a

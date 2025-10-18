@@ -1,0 +1,6 @@
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Import/vtk3DS.h;vtkIOImport
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Import/vtk3DSImporter.h;vtkIOImport
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Import/vtkGLTFImporter.h;vtkIOImport
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Import/vtkImporter.h;vtkIOImport
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Import/vtkVRMLImporter.h;vtkIOImport
+/home/ahmetd/BachelorThesis/paraview/VTK/IO/Import/vtkOBJImporter.h;vtkIOImport

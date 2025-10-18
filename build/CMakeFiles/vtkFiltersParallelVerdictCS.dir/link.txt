@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkFiltersParallelVerdictCS.a CMakeFiles/vtkFiltersParallelVerdictCS.dir/CMakeFiles/vtkFiltersParallelVerdictCS/vtkPCellSizeFilterClientServer.cxx.o CMakeFiles/vtkFiltersParallelVerdictCS.dir/CMakeFiles/vtkFiltersParallelVerdictCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkFiltersParallelVerdictCS.a

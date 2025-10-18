@@ -1,0 +1,4 @@
+vtkPVVTKExtensionsIOAMR
+vtkAMRFileSeriesReader
+DEPENDS
+paraview.modules.vtkPVVTKExtensionsIOCore

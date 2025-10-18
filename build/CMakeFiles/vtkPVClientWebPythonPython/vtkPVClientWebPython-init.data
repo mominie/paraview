@@ -1,0 +1,5 @@
+vtkPVClientWeb
+vtkPVWebApplication
+DEPENDS
+vtkmodules.vtkWebCore
+vtkmodules.vtkWebGLExporter

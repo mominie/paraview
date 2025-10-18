@@ -1,0 +1,11 @@
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/SceneGraph/vtkActorNode.h;vtkRenderingSceneGraph
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/SceneGraph/vtkCameraNode.h;vtkRenderingSceneGraph
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/SceneGraph/vtkLightNode.h;vtkRenderingSceneGraph
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/SceneGraph/vtkMapperNode.h;vtkRenderingSceneGraph
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/SceneGraph/vtkPolyDataMapperNode.h;vtkRenderingSceneGraph
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/SceneGraph/vtkRendererNode.h;vtkRenderingSceneGraph
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/SceneGraph/vtkViewNode.h;vtkRenderingSceneGraph
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/SceneGraph/vtkViewNodeFactory.h;vtkRenderingSceneGraph
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/SceneGraph/vtkVolumeMapperNode.h;vtkRenderingSceneGraph
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/SceneGraph/vtkVolumeNode.h;vtkRenderingSceneGraph
+/home/ahmetd/BachelorThesis/paraview/VTK/Rendering/SceneGraph/vtkWindowNode.h;vtkRenderingSceneGraph

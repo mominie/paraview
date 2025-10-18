@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkPVVTKExtensionsIOAMRCS.a CMakeFiles/vtkPVVTKExtensionsIOAMRCS.dir/CMakeFiles/vtkPVVTKExtensionsIOAMRCS/vtkAMRFileSeriesReaderClientServer.cxx.o CMakeFiles/vtkPVVTKExtensionsIOAMRCS.dir/CMakeFiles/vtkPVVTKExtensionsIOAMRCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkPVVTKExtensionsIOAMRCS.a

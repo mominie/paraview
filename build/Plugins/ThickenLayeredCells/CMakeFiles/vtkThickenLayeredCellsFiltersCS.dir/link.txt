@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libvtkThickenLayeredCellsFiltersCS.a CMakeFiles/vtkThickenLayeredCellsFiltersCS.dir/CMakeFiles/vtkThickenLayeredCellsFiltersCS/vtkThickenLayeredCellsClientServer.cxx.o CMakeFiles/vtkThickenLayeredCellsFiltersCS.dir/CMakeFiles/vtkThickenLayeredCellsFiltersCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libvtkThickenLayeredCellsFiltersCS.a

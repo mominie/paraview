@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libvtkContourLabelPluginCS.a CMakeFiles/vtkContourLabelPluginCS.dir/CMakeFiles/vtkContourLabelPluginCS/vtkContourLabelRepresentationClientServer.cxx.o CMakeFiles/vtkContourLabelPluginCS.dir/CMakeFiles/vtkContourLabelPluginCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libvtkContourLabelPluginCS.a

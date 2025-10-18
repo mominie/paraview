@@ -1,0 +1,1 @@
+#define vtkRenderingFreeType_AUTOINIT 1(vtkRenderingMatplotlib)

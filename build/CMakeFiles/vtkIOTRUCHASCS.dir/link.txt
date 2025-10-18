@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOTRUCHASCS.a CMakeFiles/vtkIOTRUCHASCS.dir/CMakeFiles/vtkIOTRUCHASCS/vtkTRUCHASReaderClientServer.cxx.o CMakeFiles/vtkIOTRUCHASCS.dir/CMakeFiles/vtkIOTRUCHASCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOTRUCHASCS.a

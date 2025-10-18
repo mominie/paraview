@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkGeovisCoreCS.a CMakeFiles/vtkGeovisCoreCS.dir/CMakeFiles/vtkGeovisCoreCS/vtkGeoProjectionClientServer.cxx.o CMakeFiles/vtkGeovisCoreCS.dir/CMakeFiles/vtkGeovisCoreCS/vtkGeoTransformClientServer.cxx.o CMakeFiles/vtkGeovisCoreCS.dir/CMakeFiles/vtkGeovisCoreCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkGeovisCoreCS.a

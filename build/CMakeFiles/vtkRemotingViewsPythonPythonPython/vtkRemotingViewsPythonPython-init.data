@@ -1,0 +1,6 @@
+vtkRemotingViewsPython
+vtkPythonRepresentation
+vtkPythonView
+vtkSMPythonViewProxy
+DEPENDS
+paraview.modules.vtkRemotingViews

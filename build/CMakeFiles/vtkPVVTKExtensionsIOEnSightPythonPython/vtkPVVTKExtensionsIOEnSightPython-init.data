@@ -1,0 +1,11 @@
+vtkPVVTKExtensionsIOEnSight
+vtkPEnSightGoldBinaryReader
+vtkPEnSightGoldReader
+vtkPEnSightReader
+vtkPGenericEnSightReader
+vtkPVEnSightMasterServerReader
+vtkPVEnSightMasterServerReader2
+vtkPVEnSightMasterServerTranslator
+DEPENDS
+vtkmodules.vtkCommonExecutionModel
+vtkmodules.vtkIOEnSight

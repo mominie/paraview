@@ -1,0 +1,1 @@
+/usr/bin/cc -fPIC -O3 -DNDEBUG -Wl,-lc -shared -Wl,-soname,libvtkgl2ps-pv5.13.so.1 -o ../../../../lib/libvtkgl2ps-pv5.13.so.5.13 CMakeFiles/gl2ps.dir/gl2ps.c.o  -Wl,-rpath,"\$ORIGIN:" ../../../../lib/libvtkpng-pv5.13.so.5.13 ../../../../lib/libvtkzlib-pv5.13.so.5.13 -lm /usr/lib/x86_64-linux-gnu/libGLX.so /usr/lib/x86_64-linux-gnu/libOpenGL.so 

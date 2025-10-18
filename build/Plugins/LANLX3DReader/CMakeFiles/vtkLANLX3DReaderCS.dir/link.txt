@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libvtkLANLX3DReaderCS.a CMakeFiles/vtkLANLX3DReaderCS.dir/CMakeFiles/vtkLANLX3DReaderCS/vtkLANLX3DReaderClientServer.cxx.o CMakeFiles/vtkLANLX3DReaderCS.dir/CMakeFiles/vtkLANLX3DReaderCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libvtkLANLX3DReaderCS.a

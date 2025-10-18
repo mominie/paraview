@@ -1,0 +1,28 @@
+{
+	"BUILD_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Qt/Widgets/pqWidgets_autogen",
+	"CMAKE_BINARY_DIR" : "/home/ahmetd/BachelorThesis/paraview/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Qt/Widgets",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/ahmetd/BachelorThesis/paraview/Qt/Widgets",
+	"CMAKE_SOURCE_DIR" : "/home/ahmetd/BachelorThesis/paraview",
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Qt/Widgets/pqWidgets_autogen/include",
+	"INPUTS" : 
+	[
+		"/home/ahmetd/BachelorThesis/paraview/Qt/Widgets/Resources/Icons/pqMultiply@2x.png",
+		"/home/ahmetd/BachelorThesis/paraview/Qt/Widgets/Resources/Icons/pqDelete.svg",
+		"/home/ahmetd/BachelorThesis/paraview/Qt/Widgets/Resources/Icons/pqMultiply.png",
+		"/home/ahmetd/BachelorThesis/paraview/Qt/Widgets/Resources/Icons/pqPlus.svg",
+		"/home/ahmetd/BachelorThesis/paraview/Qt/Widgets/Resources/Icons/pqShowMenu.svg",
+		"/home/ahmetd/BachelorThesis/paraview/Qt/Widgets/Resources/Icons/pqMinus.svg"
+	],
+	"LOCK_FILE" : "/home/ahmetd/BachelorThesis/paraview/build/Qt/Widgets/CMakeFiles/pqWidgets_autogen.dir/AutoRcc_QtWidgets_S5YYZ2ZCNV_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "QtWidgets" ],
+	"OUTPUT_CHECKSUM" : "S5YYZ2ZCNV",
+	"OUTPUT_NAME" : "qrc_QtWidgets.cpp",
+	"RCC_EXECUTABLE" : "/usr/lib/qt6/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/ahmetd/BachelorThesis/paraview/build/Qt/Widgets/CMakeFiles/pqWidgets_autogen.dir/AutoRcc_QtWidgets_S5YYZ2ZCNV_Used.txt",
+	"SOURCE" : "/home/ahmetd/BachelorThesis/paraview/Qt/Widgets/Resources/QtWidgets.qrc",
+	"VERBOSITY" : 0
+}

@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkRemotingServerManagerPythonCS.a CMakeFiles/vtkRemotingServerManagerPythonCS.dir/CMakeFiles/vtkRemotingServerManagerPythonCS/vtkPVPythonAlgorithmPluginClientServer.cxx.o CMakeFiles/vtkRemotingServerManagerPythonCS.dir/CMakeFiles/vtkRemotingServerManagerPythonCS/vtkSIPythonSourceProxyClientServer.cxx.o CMakeFiles/vtkRemotingServerManagerPythonCS.dir/CMakeFiles/vtkRemotingServerManagerPythonCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkRemotingServerManagerPythonCS.a

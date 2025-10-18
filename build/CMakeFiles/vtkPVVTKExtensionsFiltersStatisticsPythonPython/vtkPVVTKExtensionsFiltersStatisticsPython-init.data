@@ -1,0 +1,10 @@
+vtkPVVTKExtensionsFiltersStatistics
+vtkPSciVizContingencyStats
+vtkPSciVizDescriptiveStats
+vtkPSciVizKMeans
+vtkPSciVizMultiCorrelativeStats
+vtkPSciVizPCAStats
+vtkSciVizStatistics
+DEPENDS
+vtkmodules.vtkCommonExecutionModel
+vtkmodules.vtkFiltersParallelStatistics

@@ -1,0 +1,5 @@
+vtkRemotingSettings
+vtkPVGeneralSettings
+DEPENDS
+vtkmodules.vtkCommonCore
+paraview.modules.vtkPVVersioning

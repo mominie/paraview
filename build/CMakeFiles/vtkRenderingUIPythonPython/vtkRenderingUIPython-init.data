@@ -1,0 +1,5 @@
+vtkRenderingUI
+vtkGenericRenderWindowInteractor
+vtkXRenderWindowInteractor
+DEPENDS
+vtkmodules.vtkRenderingCore

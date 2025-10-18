@@ -1,0 +1,24 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/vtkIOXMLParserPython.dir/CMakeFiles/vtkIOXMLParserPython/vtkXMLDataParserPython.cxx.o"
+  "CMakeFiles/vtkIOXMLParserPython.dir/CMakeFiles/vtkIOXMLParserPython/vtkXMLDataParserPython.cxx.o.d"
+  "CMakeFiles/vtkIOXMLParserPython.dir/CMakeFiles/vtkIOXMLParserPython/vtkXMLParserPython.cxx.o"
+  "CMakeFiles/vtkIOXMLParserPython.dir/CMakeFiles/vtkIOXMLParserPython/vtkXMLParserPython.cxx.o.d"
+  "CMakeFiles/vtkIOXMLParserPython.dir/CMakeFiles/vtkIOXMLParserPython/vtkXMLUtilitiesPython.cxx.o"
+  "CMakeFiles/vtkIOXMLParserPython.dir/CMakeFiles/vtkIOXMLParserPython/vtkXMLUtilitiesPython.cxx.o.d"
+  "CMakeFiles/vtkIOXMLParserPython.dir/CMakeFiles/vtkIOXMLParserPythonPython/vtkIOXMLParserPythonInit.cxx.o"
+  "CMakeFiles/vtkIOXMLParserPython.dir/CMakeFiles/vtkIOXMLParserPythonPython/vtkIOXMLParserPythonInit.cxx.o.d"
+  "CMakeFiles/vtkIOXMLParserPython.dir/CMakeFiles/vtkIOXMLParserPythonPython/vtkIOXMLParserPythonInitImpl.cxx.o"
+  "CMakeFiles/vtkIOXMLParserPython.dir/CMakeFiles/vtkIOXMLParserPythonPython/vtkIOXMLParserPythonInitImpl.cxx.o.d"
+  "CMakeFiles/vtkIOXMLParserPython/vtkXMLDataParserPython.cxx"
+  "CMakeFiles/vtkIOXMLParserPython/vtkXMLParserPython.cxx"
+  "CMakeFiles/vtkIOXMLParserPython/vtkXMLUtilitiesPython.cxx"
+  "CMakeFiles/vtkIOXMLParserPythonPython/vtkIOXMLParserPythonInit.cxx"
+  "CMakeFiles/vtkIOXMLParserPythonPython/vtkIOXMLParserPythonInitImpl.cxx"
+  "lib/python3.12/site-packages/vtkmodules/vtkIOXMLParser.pdb"
+  "lib/python3.12/site-packages/vtkmodules/vtkIOXMLParser.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkIOXMLParserPython.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

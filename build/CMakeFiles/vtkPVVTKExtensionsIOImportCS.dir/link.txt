@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkPVVTKExtensionsIOImportCS.a CMakeFiles/vtkPVVTKExtensionsIOImportCS.dir/CMakeFiles/vtkPVVTKExtensionsIOImportCS/vtkMetaImporterClientServer.cxx.o CMakeFiles/vtkPVVTKExtensionsIOImportCS.dir/CMakeFiles/vtkPVVTKExtensionsIOImportCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkPVVTKExtensionsIOImportCS.a

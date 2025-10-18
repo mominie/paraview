@@ -1,0 +1,42 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkAMRConnectivityPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkAMRConnectivityPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkAMRDualClipPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkAMRDualClipPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkAMRDualContourPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkAMRDualContourPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkAMRDualGridHelperPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkAMRDualGridHelperPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkAMRFragmentIntegrationPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkAMRFragmentIntegrationPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkAMRFragmentsFilterPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkAMRFragmentsFilterPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkPVAMRDualClipPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkPVAMRDualClipPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkPVAMRDualContourPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkPVAMRDualContourPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkPVAMRFragmentIntegrationPython.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkPVAMRFragmentIntegrationPython.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPythonPython/vtkPVVTKExtensionsAMRPythonInit.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPythonPython/vtkPVVTKExtensionsAMRPythonInit.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPythonPython/vtkPVVTKExtensionsAMRPythonInitImpl.cxx.o"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/CMakeFiles/vtkPVVTKExtensionsAMRPythonPython/vtkPVVTKExtensionsAMRPythonInitImpl.cxx.o.d"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkAMRConnectivityPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkAMRDualClipPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkAMRDualContourPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkAMRDualGridHelperPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkAMRFragmentIntegrationPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkAMRFragmentsFilterPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkPVAMRDualClipPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkPVAMRDualContourPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPython/vtkPVAMRFragmentIntegrationPython.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPythonPython/vtkPVVTKExtensionsAMRPythonInit.cxx"
+  "CMakeFiles/vtkPVVTKExtensionsAMRPythonPython/vtkPVVTKExtensionsAMRPythonInitImpl.cxx"
+  "lib/python3.12/site-packages/paraview/modules/vtkPVVTKExtensionsAMR.pdb"
+  "lib/python3.12/site-packages/paraview/modules/vtkPVVTKExtensionsAMR.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkPVVTKExtensionsAMRPython.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

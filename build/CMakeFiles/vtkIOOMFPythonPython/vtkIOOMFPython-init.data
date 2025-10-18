@@ -1,0 +1,4 @@
+vtkIOOMF
+vtkOMFReader
+DEPENDS
+vtkmodules.vtkCommonExecutionModel

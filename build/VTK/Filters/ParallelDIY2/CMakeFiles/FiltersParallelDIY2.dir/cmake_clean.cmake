@@ -1,0 +1,40 @@
+file(REMOVE_RECURSE
+  "../../../lib/.1"
+  "../../../lib/libvtkFiltersParallelDIY2-pv5.13.pdb"
+  "../../../lib/libvtkFiltersParallelDIY2-pv5.13.so"
+  "../../../lib/libvtkFiltersParallelDIY2-pv5.13.so.1"
+  "../../../lib/libvtkFiltersParallelDIY2-pv5.13.so.5.13"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkAdaptiveResampleToImage.cxx.o"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkAdaptiveResampleToImage.cxx.o.d"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkDIYKdTreeUtilities.cxx.o"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkDIYKdTreeUtilities.cxx.o.d"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkExtractSubsetWithSeed.cxx.o"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkExtractSubsetWithSeed.cxx.o.d"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkFiltersParallelDIY2ObjectFactory.cxx.o"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkFiltersParallelDIY2ObjectFactory.cxx.o.d"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkGenerateGlobalIds.cxx.o"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkGenerateGlobalIds.cxx.o.d"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkGhostCellsGenerator.cxx.o"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkGhostCellsGenerator.cxx.o.d"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkNativePartitioningStrategy.cxx.o"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkNativePartitioningStrategy.cxx.o.d"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkOverlappingCellsDetector.cxx.o"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkOverlappingCellsDetector.cxx.o.d"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkPResampleToImage.cxx.o"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkPResampleToImage.cxx.o.d"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkPResampleWithDataSet.cxx.o"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkPResampleWithDataSet.cxx.o.d"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkPartitioningStrategy.cxx.o"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkPartitioningStrategy.cxx.o.d"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkProbeLineFilter.cxx.o"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkProbeLineFilter.cxx.o.d"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkRedistributeDataSetFilter.cxx.o"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkRedistributeDataSetFilter.cxx.o.d"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkStitchImageDataWithGhosts.cxx.o"
+  "CMakeFiles/FiltersParallelDIY2.dir/vtkStitchImageDataWithGhosts.cxx.o.d"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/FiltersParallelDIY2.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

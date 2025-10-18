@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOAsynchronousCS.a CMakeFiles/vtkIOAsynchronousCS.dir/CMakeFiles/vtkIOAsynchronousCS/vtkThreadedImageWriterClientServer.cxx.o CMakeFiles/vtkIOAsynchronousCS.dir/CMakeFiles/vtkIOAsynchronousCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOAsynchronousCS.a

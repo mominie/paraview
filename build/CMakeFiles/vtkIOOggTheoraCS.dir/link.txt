@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOOggTheoraCS.a CMakeFiles/vtkIOOggTheoraCS.dir/CMakeFiles/vtkIOOggTheoraCS/vtkOggTheoraWriterClientServer.cxx.o CMakeFiles/vtkIOOggTheoraCS.dir/CMakeFiles/vtkIOOggTheoraCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOOggTheoraCS.a

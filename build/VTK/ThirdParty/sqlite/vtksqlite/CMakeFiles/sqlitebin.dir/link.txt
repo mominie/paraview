@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG -Wl,-lc CMakeFiles/sqlitebin.dir/shell.c.o -o ../../../../bin/sqlitebin-pv5.13  -Wl,-rpath,"\$ORIGIN/../lib" ../../../../lib/libvtksqlite-pv5.13.so.5.13 

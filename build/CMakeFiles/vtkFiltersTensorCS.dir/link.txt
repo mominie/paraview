@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkFiltersTensorCS.a CMakeFiles/vtkFiltersTensorCS.dir/CMakeFiles/vtkFiltersTensorCS/vtkTensorPrincipalInvariantsClientServer.cxx.o CMakeFiles/vtkFiltersTensorCS.dir/CMakeFiles/vtkFiltersTensorCS/vtkYieldCriteriaClientServer.cxx.o CMakeFiles/vtkFiltersTensorCS.dir/CMakeFiles/vtkFiltersTensorCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkFiltersTensorCS.a

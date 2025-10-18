@@ -1,0 +1,42 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPython/vtkMPASReaderPython.cxx.o"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPython/vtkMPASReaderPython.cxx.o.d"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPython/vtkNetCDFCAMReaderPython.cxx.o"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPython/vtkNetCDFCAMReaderPython.cxx.o.d"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPython/vtkNetCDFCFReaderPython.cxx.o"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPython/vtkNetCDFCFReaderPython.cxx.o.d"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPython/vtkNetCDFCFWriterPython.cxx.o"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPython/vtkNetCDFCFWriterPython.cxx.o.d"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPython/vtkNetCDFPOPReaderPython.cxx.o"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPython/vtkNetCDFPOPReaderPython.cxx.o.d"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPython/vtkNetCDFReaderPython.cxx.o"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPython/vtkNetCDFReaderPython.cxx.o.d"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPython/vtkNetCDFUGRIDReaderPython.cxx.o"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPython/vtkNetCDFUGRIDReaderPython.cxx.o.d"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPython/vtkSLACParticleReaderPython.cxx.o"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPython/vtkSLACParticleReaderPython.cxx.o.d"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPython/vtkSLACReaderPython.cxx.o"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPython/vtkSLACReaderPython.cxx.o.d"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPythonPython/vtkIONetCDFPythonInit.cxx.o"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPythonPython/vtkIONetCDFPythonInit.cxx.o.d"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPythonPython/vtkIONetCDFPythonInitImpl.cxx.o"
+  "CMakeFiles/vtkIONetCDFPython.dir/CMakeFiles/vtkIONetCDFPythonPython/vtkIONetCDFPythonInitImpl.cxx.o.d"
+  "CMakeFiles/vtkIONetCDFPython/vtkMPASReaderPython.cxx"
+  "CMakeFiles/vtkIONetCDFPython/vtkNetCDFCAMReaderPython.cxx"
+  "CMakeFiles/vtkIONetCDFPython/vtkNetCDFCFReaderPython.cxx"
+  "CMakeFiles/vtkIONetCDFPython/vtkNetCDFCFWriterPython.cxx"
+  "CMakeFiles/vtkIONetCDFPython/vtkNetCDFPOPReaderPython.cxx"
+  "CMakeFiles/vtkIONetCDFPython/vtkNetCDFReaderPython.cxx"
+  "CMakeFiles/vtkIONetCDFPython/vtkNetCDFUGRIDReaderPython.cxx"
+  "CMakeFiles/vtkIONetCDFPython/vtkSLACParticleReaderPython.cxx"
+  "CMakeFiles/vtkIONetCDFPython/vtkSLACReaderPython.cxx"
+  "CMakeFiles/vtkIONetCDFPythonPython/vtkIONetCDFPythonInit.cxx"
+  "CMakeFiles/vtkIONetCDFPythonPython/vtkIONetCDFPythonInitImpl.cxx"
+  "lib/python3.12/site-packages/vtkmodules/vtkIONetCDF.pdb"
+  "lib/python3.12/site-packages/vtkmodules/vtkIONetCDF.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkIONetCDFPython.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

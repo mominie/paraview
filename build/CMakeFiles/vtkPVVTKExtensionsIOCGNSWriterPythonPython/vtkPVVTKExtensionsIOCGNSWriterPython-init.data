@@ -1,0 +1,4 @@
+vtkPVVTKExtensionsIOCGNSWriter
+vtkCGNSWriter
+DEPENDS
+vtkmodules.vtkIOCore

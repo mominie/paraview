@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libvtkExplicitStructuredGridCS.a CMakeFiles/vtkExplicitStructuredGridCS.dir/CMakeFiles/vtkExplicitStructuredGridCS/vtkExplicitStructuredGridGeneratorSourceClientServer.cxx.o CMakeFiles/vtkExplicitStructuredGridCS.dir/CMakeFiles/vtkExplicitStructuredGridCS/vtkExplicitStructuredGridPythonExtractorClientServer.cxx.o CMakeFiles/vtkExplicitStructuredGridCS.dir/CMakeFiles/vtkExplicitStructuredGridCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libvtkExplicitStructuredGridCS.a

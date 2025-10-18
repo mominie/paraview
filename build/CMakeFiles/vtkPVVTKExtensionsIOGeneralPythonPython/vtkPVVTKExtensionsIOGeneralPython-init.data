@@ -1,0 +1,12 @@
+vtkPVVTKExtensionsIOGeneral
+vtkEnsembleDataReader
+vtkNastranBDFReader
+vtkPhastaReader
+vtkPPhastaReader
+vtkPVPLYWriter
+vtkUnstructuredPOPReader
+vtkVRMLSource
+DEPENDS
+vtkmodules.vtkCommonDataModel
+vtkmodules.vtkCommonExecutionModel
+vtkmodules.vtkIOCore

@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libvtkPrismReadersCS.a CMakeFiles/vtkPrismReadersCS.dir/CMakeFiles/vtkPrismReadersCS/vtkPrismSESAMEFileSeriesReaderClientServer.cxx.o CMakeFiles/vtkPrismReadersCS.dir/CMakeFiles/vtkPrismReadersCS/vtkPrismSESAMEReaderClientServer.cxx.o CMakeFiles/vtkPrismReadersCS.dir/CMakeFiles/vtkPrismReadersCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libvtkPrismReadersCS.a

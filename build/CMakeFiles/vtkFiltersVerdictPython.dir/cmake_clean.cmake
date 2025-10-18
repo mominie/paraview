@@ -1,0 +1,30 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/vtkFiltersVerdictPython.dir/CMakeFiles/vtkFiltersVerdictPython/vtkBoundaryMeshQualityPython.cxx.o"
+  "CMakeFiles/vtkFiltersVerdictPython.dir/CMakeFiles/vtkFiltersVerdictPython/vtkBoundaryMeshQualityPython.cxx.o.d"
+  "CMakeFiles/vtkFiltersVerdictPython.dir/CMakeFiles/vtkFiltersVerdictPython/vtkCellQualityPython.cxx.o"
+  "CMakeFiles/vtkFiltersVerdictPython.dir/CMakeFiles/vtkFiltersVerdictPython/vtkCellQualityPython.cxx.o.d"
+  "CMakeFiles/vtkFiltersVerdictPython.dir/CMakeFiles/vtkFiltersVerdictPython/vtkCellSizeFilterPython.cxx.o"
+  "CMakeFiles/vtkFiltersVerdictPython.dir/CMakeFiles/vtkFiltersVerdictPython/vtkCellSizeFilterPython.cxx.o.d"
+  "CMakeFiles/vtkFiltersVerdictPython.dir/CMakeFiles/vtkFiltersVerdictPython/vtkMatrixMathFilterPython.cxx.o"
+  "CMakeFiles/vtkFiltersVerdictPython.dir/CMakeFiles/vtkFiltersVerdictPython/vtkMatrixMathFilterPython.cxx.o.d"
+  "CMakeFiles/vtkFiltersVerdictPython.dir/CMakeFiles/vtkFiltersVerdictPython/vtkMeshQualityPython.cxx.o"
+  "CMakeFiles/vtkFiltersVerdictPython.dir/CMakeFiles/vtkFiltersVerdictPython/vtkMeshQualityPython.cxx.o.d"
+  "CMakeFiles/vtkFiltersVerdictPython.dir/CMakeFiles/vtkFiltersVerdictPythonPython/vtkFiltersVerdictPythonInit.cxx.o"
+  "CMakeFiles/vtkFiltersVerdictPython.dir/CMakeFiles/vtkFiltersVerdictPythonPython/vtkFiltersVerdictPythonInit.cxx.o.d"
+  "CMakeFiles/vtkFiltersVerdictPython.dir/CMakeFiles/vtkFiltersVerdictPythonPython/vtkFiltersVerdictPythonInitImpl.cxx.o"
+  "CMakeFiles/vtkFiltersVerdictPython.dir/CMakeFiles/vtkFiltersVerdictPythonPython/vtkFiltersVerdictPythonInitImpl.cxx.o.d"
+  "CMakeFiles/vtkFiltersVerdictPython/vtkBoundaryMeshQualityPython.cxx"
+  "CMakeFiles/vtkFiltersVerdictPython/vtkCellQualityPython.cxx"
+  "CMakeFiles/vtkFiltersVerdictPython/vtkCellSizeFilterPython.cxx"
+  "CMakeFiles/vtkFiltersVerdictPython/vtkMatrixMathFilterPython.cxx"
+  "CMakeFiles/vtkFiltersVerdictPython/vtkMeshQualityPython.cxx"
+  "CMakeFiles/vtkFiltersVerdictPythonPython/vtkFiltersVerdictPythonInit.cxx"
+  "CMakeFiles/vtkFiltersVerdictPythonPython/vtkFiltersVerdictPythonInitImpl.cxx"
+  "lib/python3.12/site-packages/vtkmodules/vtkFiltersVerdict.pdb"
+  "lib/python3.12/site-packages/vtkmodules/vtkFiltersVerdict.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkFiltersVerdictPython.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

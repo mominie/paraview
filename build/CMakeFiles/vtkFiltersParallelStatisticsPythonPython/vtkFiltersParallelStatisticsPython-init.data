@@ -1,0 +1,14 @@
+vtkFiltersParallelStatistics
+vtkPAutoCorrelativeStatistics
+vtkPBivariateLinearTableThreshold
+vtkPComputeQuantiles
+vtkPComputeQuartiles
+vtkPContingencyStatistics
+vtkPCorrelativeStatistics
+vtkPDescriptiveStatistics
+vtkPKMeansStatistics
+vtkPMultiCorrelativeStatistics
+vtkPOrderStatistics
+vtkPPCAStatistics
+DEPENDS
+vtkmodules.vtkFiltersStatistics

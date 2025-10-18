@@ -1,0 +1,9 @@
+vtkWebCore
+vtkDataEncoder
+vtkObjectIdMap
+vtkRemoteInteractionAdapter
+vtkWebApplication
+vtkWebInteractionEvent
+vtkWebUtilities
+DEPENDS
+vtkmodules.vtkCommonCore

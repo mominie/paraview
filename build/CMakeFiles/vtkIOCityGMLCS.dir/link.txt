@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOCityGMLCS.a CMakeFiles/vtkIOCityGMLCS.dir/CMakeFiles/vtkIOCityGMLCS/vtkCityGMLReaderClientServer.cxx.o CMakeFiles/vtkIOCityGMLCS.dir/CMakeFiles/vtkIOCityGMLCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOCityGMLCS.a

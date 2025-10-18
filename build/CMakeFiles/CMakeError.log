@@ -1,0 +1,221 @@
+Checking whether CXX compiler has environ in stdlib.h failed to compile with the following output:
+Change Dir: '/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/KWSys/vtksys/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_81a17/fast
+/usr/bin/gmake  -f CMakeFiles/cmTC_81a17.dir/build.make CMakeFiles/cmTC_81a17.dir/build
+gmake[1]: Entering directory '/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/KWSys/vtksys/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_81a17.dir/kwsysPlatformTestsCXX.cxx.o
+/usr/bin/c++ -DTEST_KWSYS_CXX_HAS_ENVIRON_IN_STDLIB_H  -std=c++11 -fPIE -o CMakeFiles/cmTC_81a17.dir/kwsysPlatformTestsCXX.cxx.o -c /home/ahmetd/BachelorThesis/paraview/VTK/Utilities/KWSys/vtksys/kwsysPlatformTestsCXX.cxx
+/home/ahmetd/BachelorThesis/paraview/VTK/Utilities/KWSys/vtksys/kwsysPlatformTestsCXX.cxx: In function ‘int main()’:
+/home/ahmetd/BachelorThesis/paraview/VTK/Utilities/KWSys/vtksys/kwsysPlatformTestsCXX.cxx:53:13: error: ‘environ’ was not declared in this scope; did you mean ‘union’?
+   53 |   char* e = environ[0];
+      |             ^~~~~~~
+      |             union
+gmake[1]: *** [CMakeFiles/cmTC_81a17.dir/build.make:78: CMakeFiles/cmTC_81a17.dir/kwsysPlatformTestsCXX.cxx.o] Error 1
+gmake[1]: Leaving directory '/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/KWSys/vtksys/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_81a17/fast] Error 2
+
+
+
+Checking whether CXX compiler struct stat has st_mtimespec member failed to compile with the following output:
+Change Dir: '/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/KWSys/vtksys/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_56979/fast
+/usr/bin/gmake  -f CMakeFiles/cmTC_56979.dir/build.make CMakeFiles/cmTC_56979.dir/build
+gmake[1]: Entering directory '/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/KWSys/vtksys/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_56979.dir/kwsysPlatformTestsCXX.cxx.o
+/usr/bin/c++ -DTEST_KWSYS_CXX_STAT_HAS_ST_MTIMESPEC  -std=c++11 -fPIE -o CMakeFiles/cmTC_56979.dir/kwsysPlatformTestsCXX.cxx.o -c /home/ahmetd/BachelorThesis/paraview/VTK/Utilities/KWSys/vtksys/kwsysPlatformTestsCXX.cxx
+/home/ahmetd/BachelorThesis/paraview/VTK/Utilities/KWSys/vtksys/kwsysPlatformTestsCXX.cxx: In function ‘int main()’:
+/home/ahmetd/BachelorThesis/paraview/VTK/Utilities/KWSys/vtksys/kwsysPlatformTestsCXX.cxx:26:15: error: ‘struct stat’ has no member named ‘st_mtimespec’
+   26 |   (void)stat1.st_mtimespec.tv_sec;
+      |               ^~~~~~~~~~~~
+/home/ahmetd/BachelorThesis/paraview/VTK/Utilities/KWSys/vtksys/kwsysPlatformTestsCXX.cxx:27:15: error: ‘struct stat’ has no member named ‘st_mtimespec’
+   27 |   (void)stat1.st_mtimespec.tv_nsec;
+      |               ^~~~~~~~~~~~
+gmake[1]: *** [CMakeFiles/cmTC_56979.dir/build.make:78: CMakeFiles/cmTC_56979.dir/kwsysPlatformTestsCXX.cxx.o] Error 1
+gmake[1]: Leaving directory '/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/KWSys/vtksys/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_56979/fast] Error 2
+
+
+
+Performing Test vtk_undefined_symbols_allowed failed with the following output:
+Change Dir: '/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed'
+
+Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile
+/usr/bin/cmake -S/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed -B/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/bin/cmake -E cmake_progress_start /home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed/CMakeFiles /home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed//CMakeFiles/progress.marks
+/usr/bin/gmake  -f CMakeFiles/Makefile2 all
+gmake[1]: Entering directory '/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed'
+/usr/bin/gmake  -f CMakeFiles/undefined.dir/build.make CMakeFiles/undefined.dir/depend
+gmake[2]: Entering directory '/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed'
+cd /home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed /home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed /home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed /home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed /home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed/CMakeFiles/undefined.dir/DependInfo.cmake
+Dependee "/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed/CMakeFiles/undefined.dir/DependInfo.cmake" is newer than depender "/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed/CMakeFiles/undefined.dir/depend.internal".
+Dependee "/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed/CMakeFiles/undefined.dir/depend.internal".
+Scanning dependencies of target undefined
+gmake[2]: Leaving directory '/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed'
+/usr/bin/gmake  -f CMakeFiles/undefined.dir/build.make CMakeFiles/undefined.dir/build
+gmake[2]: Entering directory '/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed'
+[ 25%] Building C object CMakeFiles/undefined.dir/uses_undefined.c.o
+/usr/bin/cc -Dundefined_EXPORTS  -fPIC -o CMakeFiles/undefined.dir/uses_undefined.c.o -c /home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed/uses_undefined.c
+[ 50%] Linking C shared library libundefined.so
+/usr/bin/cmake -E cmake_link_script CMakeFiles/undefined.dir/link.txt --verbose=1
+/usr/bin/cc -fPIC -shared -Wl,-soname,libundefined.so -o libundefined.so CMakeFiles/undefined.dir/uses_undefined.c.o 
+gmake[2]: Leaving directory '/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed'
+[ 50%] Built target undefined
+/usr/bin/gmake  -f CMakeFiles/undefined_exe.dir/build.make CMakeFiles/undefined_exe.dir/depend
+gmake[2]: Entering directory '/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed'
+cd /home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed /home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed /home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed /home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed /home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed/CMakeFiles/undefined_exe.dir/DependInfo.cmake
+Dependee "/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed/CMakeFiles/undefined_exe.dir/DependInfo.cmake" is newer than depender "/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed/CMakeFiles/undefined_exe.dir/depend.internal".
+Dependee "/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed/CMakeFiles/undefined_exe.dir/depend.internal".
+Scanning dependencies of target undefined_exe
+gmake[2]: Leaving directory '/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed'
+/usr/bin/gmake  -f CMakeFiles/undefined_exe.dir/build.make CMakeFiles/undefined_exe.dir/build
+gmake[2]: Entering directory '/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed'
+[ 75%] Building C object CMakeFiles/undefined_exe.dir/main.c.o
+/usr/bin/cc    -o CMakeFiles/undefined_exe.dir/main.c.o -c /home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed/main.c
+[100%] Linking C executable undefined_exe
+/usr/bin/cmake -E cmake_link_script CMakeFiles/undefined_exe.dir/link.txt --verbose=1
+/usr/bin/cc CMakeFiles/undefined_exe.dir/main.c.o -o undefined_exe  -Wl,-rpath,/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed libundefined.so 
+/usr/bin/ld: libundefined.so: undefined reference to `undefined'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/undefined_exe.dir/build.make:97: undefined_exe] Error 1
+gmake[2]: Leaving directory '/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed'
+gmake[1]: *** [CMakeFiles/Makefile2:111: CMakeFiles/undefined_exe.dir/all] Error 2
+gmake[1]: Leaving directory '/home/ahmetd/BachelorThesis/paraview/build/VTK/Utilities/Python/CMakeTmp/vtk_undefined_symbols_allowed'
+gmake: *** [Makefile:91: all] Error 2
+
+
+Performing Other Test HAVE_TM_ZONE failed with the following output:
+Change Dir: '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_75c07/fast
+/usr/bin/gmake  -f CMakeFiles/cmTC_75c07.dir/build.make CMakeFiles/cmTC_75c07.dir/build
+gmake[1]: Entering directory '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_75c07.dir/HDFTests.c.o
+/usr/bin/cc   -fPIE   -DHAVE_TM_ZONE  -DHAVE_SYS_TIME_H -DHAVE_UNISTD_H -DHAVE_SYS_TYPES_H -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -o CMakeFiles/cmTC_75c07.dir/HDFTests.c.o -c /home/ahmetd/BachelorThesis/paraview/VTK/ThirdParty/hdf5/vtkhdf5/config/cmake_ext_mod/HDFTests.c
+Linking C executable cmTC_75c07
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_75c07.dir/link.txt --verbose=1
+/usr/bin/cc CMakeFiles/cmTC_75c07.dir/HDFTests.c.o -o cmTC_75c07  -lm 
+/usr/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':
+(.text+0x1b): undefined reference to `main'
+collect2: error: ld returned 1 exit status
+gmake[1]: *** [CMakeFiles/cmTC_75c07.dir/build.make:99: cmTC_75c07] Error 1
+gmake[1]: Leaving directory '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_75c07/fast] Error 2
+
+
+Performing Other Test HAVE_STRUCT_TM_TM_ZONE failed with the following output:
+Change Dir: '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3435f/fast
+/usr/bin/gmake  -f CMakeFiles/cmTC_3435f.dir/build.make CMakeFiles/cmTC_3435f.dir/build
+gmake[1]: Entering directory '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_3435f.dir/HDFTests.c.o
+/usr/bin/cc   -fPIE   -DHAVE_STRUCT_TM_TM_ZONE  -DHAVE_SYS_TIME_H -DHAVE_UNISTD_H -DHAVE_SYS_TYPES_H -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -o CMakeFiles/cmTC_3435f.dir/HDFTests.c.o -c /home/ahmetd/BachelorThesis/paraview/VTK/ThirdParty/hdf5/vtkhdf5/config/cmake_ext_mod/HDFTests.c
+Linking C executable cmTC_3435f
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3435f.dir/link.txt --verbose=1
+/usr/bin/cc CMakeFiles/cmTC_3435f.dir/HDFTests.c.o -o cmTC_3435f  -lm 
+/usr/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':
+(.text+0x1b): undefined reference to `main'
+collect2: error: ld returned 1 exit status
+gmake[1]: *** [CMakeFiles/cmTC_3435f.dir/build.make:99: cmTC_3435f] Error 1
+gmake[1]: Leaving directory '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_3435f/fast] Error 2
+
+
+Test H5_LDOUBLE_TO_LONG_SPECIAL Run failed with the following output and exit code:
+ Change Dir: '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7c617/fast
+/usr/bin/gmake  -f CMakeFiles/cmTC_7c617.dir/build.make CMakeFiles/cmTC_7c617.dir/build
+gmake[1]: Entering directory '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_7c617.dir/ConversionTests.c.o
+/usr/bin/cc   -DH5_LDOUBLE_TO_LONG_SPECIAL_TEST -fPIE -o CMakeFiles/cmTC_7c617.dir/ConversionTests.c.o -c /home/ahmetd/BachelorThesis/paraview/VTK/ThirdParty/hdf5/vtkhdf5/config/cmake/ConversionTests.c
+Linking C executable cmTC_7c617
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7c617.dir/link.txt --verbose=1
+/usr/bin/cc   -DH5_LDOUBLE_TO_LONG_SPECIAL_TEST CMakeFiles/cmTC_7c617.dir/ConversionTests.c.o -o cmTC_7c617 
+gmake[1]: Leaving directory '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+
+
+Test H5_LONG_TO_LDOUBLE_SPECIAL Run failed with the following output and exit code:
+ Change Dir: '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c6e83/fast
+/usr/bin/gmake  -f CMakeFiles/cmTC_c6e83.dir/build.make CMakeFiles/cmTC_c6e83.dir/build
+gmake[1]: Entering directory '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_c6e83.dir/ConversionTests.c.o
+/usr/bin/cc   -DH5_LONG_TO_LDOUBLE_SPECIAL_TEST -fPIE -o CMakeFiles/cmTC_c6e83.dir/ConversionTests.c.o -c /home/ahmetd/BachelorThesis/paraview/VTK/ThirdParty/hdf5/vtkhdf5/config/cmake/ConversionTests.c
+Linking C executable cmTC_c6e83
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c6e83.dir/link.txt --verbose=1
+/usr/bin/cc   -DH5_LONG_TO_LDOUBLE_SPECIAL_TEST CMakeFiles/cmTC_c6e83.dir/ConversionTests.c.o -o cmTC_c6e83 
+gmake[1]: Leaving directory '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+
+
+Test H5_DISABLE_SOME_LDOUBLE_CONV Run failed with the following output and exit code:
+ Change Dir: '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_80b7c/fast
+/usr/bin/gmake  -f CMakeFiles/cmTC_80b7c.dir/build.make CMakeFiles/cmTC_80b7c.dir/build
+gmake[1]: Entering directory '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_80b7c.dir/ConversionTests.c.o
+/usr/bin/cc   -DH5_DISABLE_SOME_LDOUBLE_CONV_TEST -fPIE -o CMakeFiles/cmTC_80b7c.dir/ConversionTests.c.o -c /home/ahmetd/BachelorThesis/paraview/VTK/ThirdParty/hdf5/vtkhdf5/config/cmake/ConversionTests.c
+Linking C executable cmTC_80b7c
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_80b7c.dir/link.txt --verbose=1
+/usr/bin/cc   -DH5_DISABLE_SOME_LDOUBLE_CONV_TEST CMakeFiles/cmTC_80b7c.dir/ConversionTests.c.o -o cmTC_80b7c 
+gmake[1]: Leaving directory '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+
+
+Determining if the HDF5 Multi_Dataset exists failed with the following output:
+Change Dir: '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_94ab0/fast
+/usr/bin/gmake  -f CMakeFiles/cmTC_94ab0.dir/build.make CMakeFiles/cmTC_94ab0.dir/build
+gmake[1]: Entering directory '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_94ab0.dir/test_HDF.c.o
+/usr/bin/cc   -std=gnu99 -fPIE -o CMakeFiles/cmTC_94ab0.dir/test_HDF.c.o -c /home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp/test_HDF.c
+/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp/test_HDF.c:2:11: fatal error: hdf5.h: No such file or directory
+    2 |  #include "hdf5.h"
+      |           ^~~~~~~~
+compilation terminated.
+gmake[1]: *** [CMakeFiles/cmTC_94ab0.dir/build.make:78: CMakeFiles/cmTC_94ab0.dir/test_HDF.c.o] Error 1
+gmake[1]: Leaving directory '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_94ab0/fast] Error 2
+
+
+
+Determining if the HDF5 Collective_metadata exists failed with the following output:
+Change Dir: '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cf165/fast
+/usr/bin/gmake  -f CMakeFiles/cmTC_cf165.dir/build.make CMakeFiles/cmTC_cf165.dir/build
+gmake[1]: Entering directory '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_cf165.dir/test_HDF.c.o
+/usr/bin/cc   -std=gnu99 -fPIE -o CMakeFiles/cmTC_cf165.dir/test_HDF.c.o -c /home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp/test_HDF.c
+/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp/test_HDF.c:2:11: fatal error: hdf5.h: No such file or directory
+    2 |  #include "hdf5.h"
+      |           ^~~~~~~~
+compilation terminated.
+gmake[1]: *** [CMakeFiles/cmTC_cf165.dir/build.make:78: CMakeFiles/cmTC_cf165.dir/test_HDF.c.o] Error 1
+gmake[1]: Leaving directory '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_cf165/fast] Error 2
+
+
+
+Determining if the HDF5 H5Pset_file_space_strategy exists failed with the following output:
+Change Dir: '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_9bfae/fast
+/usr/bin/gmake  -f CMakeFiles/cmTC_9bfae.dir/build.make CMakeFiles/cmTC_9bfae.dir/build
+gmake[1]: Entering directory '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_9bfae.dir/test_HDF.c.o
+/usr/bin/cc   -std=gnu99 -fPIE -o CMakeFiles/cmTC_9bfae.dir/test_HDF.c.o -c /home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp/test_HDF.c
+/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp/test_HDF.c:2:11: fatal error: hdf5.h: No such file or directory
+    2 |  #include "hdf5.h"
+      |           ^~~~~~~~
+compilation terminated.
+gmake[1]: *** [CMakeFiles/cmTC_9bfae.dir/build.make:78: CMakeFiles/cmTC_9bfae.dir/test_HDF.c.o] Error 1
+gmake[1]: Leaving directory '/home/ahmetd/BachelorThesis/paraview/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_9bfae/fast] Error 2
+
+
+

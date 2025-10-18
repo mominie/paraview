@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkPVVersioningCS.a CMakeFiles/vtkPVVersioningCS.dir/CMakeFiles/vtkPVVersioningCS/vtkParaViewDeprecationClientServer.cxx.o CMakeFiles/vtkPVVersioningCS.dir/CMakeFiles/vtkPVVersioningCS/vtkPVVersionClientServer.cxx.o CMakeFiles/vtkPVVersioningCS.dir/CMakeFiles/vtkPVVersioningCS/vtkPVVersionQuickClientServer.cxx.o CMakeFiles/vtkPVVersioningCS.dir/CMakeFiles/vtkPVVersioningCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkPVVersioningCS.a

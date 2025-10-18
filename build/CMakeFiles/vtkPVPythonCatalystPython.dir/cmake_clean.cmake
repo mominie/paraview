@@ -1,0 +1,42 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPython/CPythonAdaptorAPIPython.cxx.o"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPython/CPythonAdaptorAPIPython.cxx.o.d"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPython/FortranPythonAdaptorAPIManglingPython.cxx.o"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPython/FortranPythonAdaptorAPIManglingPython.cxx.o.d"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPython/FortranPythonAdaptorAPIPython.cxx.o"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPython/FortranPythonAdaptorAPIPython.cxx.o.d"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPython/vtkCPPythonAdaptorAPIPython.cxx.o"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPython/vtkCPPythonAdaptorAPIPython.cxx.o.d"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPython/vtkCPPythonPipelinePython.cxx.o"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPython/vtkCPPythonPipelinePython.cxx.o.d"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPython/vtkCPPythonScriptPipelinePython.cxx.o"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPython/vtkCPPythonScriptPipelinePython.cxx.o.d"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPython/vtkCPPythonScriptV2HelperPython.cxx.o"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPython/vtkCPPythonScriptV2HelperPython.cxx.o.d"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPython/vtkCPPythonScriptV2PipelinePython.cxx.o"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPython/vtkCPPythonScriptV2PipelinePython.cxx.o.d"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPython/vtkCPPythonStringPipelinePython.cxx.o"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPython/vtkCPPythonStringPipelinePython.cxx.o.d"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPythonPython/vtkPVPythonCatalystPythonInit.cxx.o"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPythonPython/vtkPVPythonCatalystPythonInit.cxx.o.d"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPythonPython/vtkPVPythonCatalystPythonInitImpl.cxx.o"
+  "CMakeFiles/vtkPVPythonCatalystPython.dir/CMakeFiles/vtkPVPythonCatalystPythonPython/vtkPVPythonCatalystPythonInitImpl.cxx.o.d"
+  "CMakeFiles/vtkPVPythonCatalystPython/CPythonAdaptorAPIPython.cxx"
+  "CMakeFiles/vtkPVPythonCatalystPython/FortranPythonAdaptorAPIManglingPython.cxx"
+  "CMakeFiles/vtkPVPythonCatalystPython/FortranPythonAdaptorAPIPython.cxx"
+  "CMakeFiles/vtkPVPythonCatalystPython/vtkCPPythonAdaptorAPIPython.cxx"
+  "CMakeFiles/vtkPVPythonCatalystPython/vtkCPPythonPipelinePython.cxx"
+  "CMakeFiles/vtkPVPythonCatalystPython/vtkCPPythonScriptPipelinePython.cxx"
+  "CMakeFiles/vtkPVPythonCatalystPython/vtkCPPythonScriptV2HelperPython.cxx"
+  "CMakeFiles/vtkPVPythonCatalystPython/vtkCPPythonScriptV2PipelinePython.cxx"
+  "CMakeFiles/vtkPVPythonCatalystPython/vtkCPPythonStringPipelinePython.cxx"
+  "CMakeFiles/vtkPVPythonCatalystPythonPython/vtkPVPythonCatalystPythonInit.cxx"
+  "CMakeFiles/vtkPVPythonCatalystPythonPython/vtkPVPythonCatalystPythonInitImpl.cxx"
+  "lib/python3.12/site-packages/paraview/modules/vtkPVPythonCatalyst.pdb"
+  "lib/python3.12/site-packages/paraview/modules/vtkPVPythonCatalyst.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/vtkPVPythonCatalystPython.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

@@ -1,0 +1,1 @@
+/usr/bin/cc -fPIC -O3 -DNDEBUG -Wl,-lc -shared -Wl,-soname,libvtkglew-pv5.13.so.1 -o ../../../../lib/libvtkglew-pv5.13.so.5.13 CMakeFiles/glew.dir/src/glew.c.o  -Wl,-rpath,::::::: /usr/lib/x86_64-linux-gnu/libGLX.so /usr/lib/x86_64-linux-gnu/libOpenGL.so 

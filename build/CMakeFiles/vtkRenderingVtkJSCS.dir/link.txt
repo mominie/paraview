@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkRenderingVtkJSCS.a CMakeFiles/vtkRenderingVtkJSCS.dir/CMakeFiles/vtkRenderingVtkJSCS/vtkVtkJSSceneGraphSerializerClientServer.cxx.o CMakeFiles/vtkRenderingVtkJSCS.dir/CMakeFiles/vtkRenderingVtkJSCS/vtkVtkJSViewNodeFactoryClientServer.cxx.o CMakeFiles/vtkRenderingVtkJSCS.dir/CMakeFiles/vtkRenderingVtkJSCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkRenderingVtkJSCS.a

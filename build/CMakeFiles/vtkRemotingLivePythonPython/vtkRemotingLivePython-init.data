@@ -1,0 +1,9 @@
+vtkRemotingLive
+vtkExtractsDeliveryHelper
+vtkLiveInsituLink
+vtkSMInsituStateLoader
+vtkSMLiveInsituLinkProxy
+vtkSteeringDataGenerator
+DEPENDS
+paraview.modules.vtkRemotingServerManager
+paraview.modules.vtkPVVTKExtensionsExtraction

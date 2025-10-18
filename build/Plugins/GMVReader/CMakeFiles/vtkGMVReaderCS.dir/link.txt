@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libvtkGMVReaderCS.a CMakeFiles/vtkGMVReaderCS.dir/CMakeFiles/vtkGMVReaderCS/vtkGMVReaderClientServer.cxx.o CMakeFiles/vtkGMVReaderCS.dir/CMakeFiles/vtkGMVReaderCSInit.cxx.o
+/usr/bin/ranlib ../../lib/libvtkGMVReaderCS.a

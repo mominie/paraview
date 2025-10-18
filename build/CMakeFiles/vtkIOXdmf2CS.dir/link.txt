@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOXdmf2CS.a CMakeFiles/vtkIOXdmf2CS.dir/CMakeFiles/vtkIOXdmf2CS/vtkSILBuilderClientServer.cxx.o CMakeFiles/vtkIOXdmf2CS.dir/CMakeFiles/vtkIOXdmf2CS/vtkXdmfDataArrayClientServer.cxx.o CMakeFiles/vtkIOXdmf2CS.dir/CMakeFiles/vtkIOXdmf2CS/vtkXdmfReaderClientServer.cxx.o CMakeFiles/vtkIOXdmf2CS.dir/CMakeFiles/vtkIOXdmf2CS/vtkXdmfWriterClientServer.cxx.o CMakeFiles/vtkIOXdmf2CS.dir/CMakeFiles/vtkIOXdmf2CSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOXdmf2CS.a

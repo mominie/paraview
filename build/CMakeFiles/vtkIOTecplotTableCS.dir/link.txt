@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkIOTecplotTableCS.a CMakeFiles/vtkIOTecplotTableCS.dir/CMakeFiles/vtkIOTecplotTableCS/vtkTecplotTableReaderClientServer.cxx.o CMakeFiles/vtkIOTecplotTableCS.dir/CMakeFiles/vtkIOTecplotTableCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkIOTecplotTableCS.a

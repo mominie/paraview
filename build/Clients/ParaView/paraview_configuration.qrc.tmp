@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/paraview/Configuration">
+    <file alias="ParaViewFilters.xml">/home/ahmetd/BachelorThesis/paraview/Clients/ParaView/ParaViewFilters.xml</file>
+    <file alias="ParaViewSources.xml">/home/ahmetd/BachelorThesis/paraview/Clients/ParaView/ParaViewSources.xml</file>
+  </qresource>
+</RCC>

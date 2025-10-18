@@ -1,0 +1,8 @@
+vtkRemotingClientServerStream
+vtkClientServerID
+vtkClientServerInterpreter
+vtkClientServerInterpreterInitializer
+vtkClientServerStream
+vtkClientServerStreamInstantiator
+DEPENDS
+vtkmodules.vtkCommonCore

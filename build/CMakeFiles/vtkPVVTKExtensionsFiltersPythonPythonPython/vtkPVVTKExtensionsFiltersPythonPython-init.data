@@ -1,0 +1,9 @@
+vtkPVVTKExtensionsFiltersPython
+vtkAnnotateAttributeDataFilter
+vtkCDBWriter
+vtkPythonAnnotationFilter
+vtkPythonCalculator
+vtkPythonProgrammableFilter
+DEPENDS
+vtkmodules.vtkCommonExecutionModel
+vtkmodules.vtkFiltersProgrammable

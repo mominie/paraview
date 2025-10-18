@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libvtkRenderingMatplotlibCS.a CMakeFiles/vtkRenderingMatplotlibCS.dir/CMakeFiles/vtkRenderingMatplotlibCS/vtkMatplotlibMathTextUtilitiesClientServer.cxx.o CMakeFiles/vtkRenderingMatplotlibCS.dir/CMakeFiles/vtkRenderingMatplotlibCSInit.cxx.o
+/usr/bin/ranlib lib/libvtkRenderingMatplotlibCS.a

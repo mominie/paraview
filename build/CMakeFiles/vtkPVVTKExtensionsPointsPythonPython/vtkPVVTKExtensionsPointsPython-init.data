@@ -1,0 +1,5 @@
+vtkPVVTKExtensionsPoints
+vtkBoundedPlaneSource
+vtkBoundedVolumeSource
+DEPENDS
+vtkmodules.vtkFiltersPoints

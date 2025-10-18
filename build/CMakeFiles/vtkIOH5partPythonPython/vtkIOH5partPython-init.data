@@ -1,0 +1,6 @@
+vtkIOH5part
+vtkH5PartReader
+DEPENDS
+vtkmodules.vtkCommonCore
+vtkmodules.vtkCommonDataModel
+vtkmodules.vtkCommonExecutionModel

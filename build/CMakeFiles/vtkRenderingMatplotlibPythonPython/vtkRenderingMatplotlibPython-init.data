@@ -1,0 +1,4 @@
+vtkRenderingMatplotlib
+vtkMatplotlibMathTextUtilities
+DEPENDS
+vtkmodules.vtkRenderingFreeType

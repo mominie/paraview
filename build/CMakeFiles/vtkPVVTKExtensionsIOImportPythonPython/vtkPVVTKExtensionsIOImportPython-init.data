@@ -1,0 +1,4 @@
+vtkPVVTKExtensionsIOImport
+vtkMetaImporter
+DEPENDS
+paraview.modules.vtkPVVTKExtensionsIOCore

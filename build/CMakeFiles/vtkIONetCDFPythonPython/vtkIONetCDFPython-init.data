@@ -1,0 +1,14 @@
+vtkIONetCDF
+vtkMPASReader
+vtkNetCDFCAMReader
+vtkNetCDFCFReader
+vtkNetCDFCFWriter
+vtkNetCDFPOPReader
+vtkNetCDFReader
+vtkNetCDFUGRIDReader
+vtkSLACParticleReader
+vtkSLACReader
+DEPENDS
+vtkmodules.vtkCommonCore
+vtkmodules.vtkCommonExecutionModel
+vtkmodules.vtkIOCore

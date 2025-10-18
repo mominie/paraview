@@ -1,0 +1,24 @@
+{
+	"BUILD_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/BagPlotViewsAndFilters/BagPlotViewsAndFilters_autogen",
+	"CMAKE_BINARY_DIR" : "/home/ahmetd/BachelorThesis/paraview/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/BagPlotViewsAndFilters",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/ahmetd/BachelorThesis/paraview/Plugins/BagPlotViewsAndFilters",
+	"CMAKE_SOURCE_DIR" : "/home/ahmetd/BachelorThesis/paraview",
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/BagPlotViewsAndFilters/BagPlotViewsAndFilters_autogen/include",
+	"INPUTS" : 
+	[
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/BagPlotViewsAndFilters/Icons/pqBagChart16.png",
+		"/home/ahmetd/BachelorThesis/paraview/Plugins/BagPlotViewsAndFilters/Icons/pqFunctionalBagChart16.png"
+	],
+	"LOCK_FILE" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/BagPlotViewsAndFilters/CMakeFiles/BagPlotViewsAndFilters_autogen.dir/AutoRcc_BagPlotViewsAndFilters_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "BagPlotViewsAndFilters" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_BagPlotViewsAndFilters.cpp",
+	"RCC_EXECUTABLE" : "/usr/lib/qt6/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/ahmetd/BachelorThesis/paraview/build/Plugins/BagPlotViewsAndFilters/CMakeFiles/BagPlotViewsAndFilters_autogen.dir/AutoRcc_BagPlotViewsAndFilters_EWIEGA46WW_Used.txt",
+	"SOURCE" : "/home/ahmetd/BachelorThesis/paraview/Plugins/BagPlotViewsAndFilters/BagPlotViewsAndFilters.qrc",
+	"VERBOSITY" : 0
+}
